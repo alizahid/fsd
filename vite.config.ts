@@ -1,6 +1,14 @@
+import { packageMap } from './scripts/pack-map'
 import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [
+    {
+      name: 'package-city-data',
+      apply: 'build',
+      async writeBundle({ dir }) {
+        await packageMap(dir!)
+      },
+    },
     {
       name: 'omit-source-plots',
       enforce: 'pre',
@@ -18,7 +26,9 @@ export default defineConfig({
     },
   ],
   build: {
+    copyPublicDir: false,
     rollupOptions: {
+      input: { index: 'index.html', blocks: 'blocks.html' },
       output: {
         manualChunks(id) {
           if (id.includes('/blocks/') && id.endsWith('.json')) return 'placements'

@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node scripts/verify.mjs && node --experimental-strip-types scripts/check-camera.mjs && node scripts/check-houses.mjs"
+    "test": "node scripts/verify.mjs && node --experimental-strip-types scripts/check-camera.mjs && node scripts/check-houses.mjs",
+    "package": "npm run build && node scripts/archive.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.2.6",
@@ -15,6 +16,8 @@
   },
   "devDependencies": {
     "@types/three": "^0.181.0",
+    "fflate": "^0.8.4",
+    "sharp": "^0.35.6",
     "typescript": "^5.9.3",
     "vite": "^7.2.4"
   }

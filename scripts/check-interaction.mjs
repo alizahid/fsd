@@ -1,4 +1,5 @@
 // Requires a local production build, Playwright and Chrome, like gallery.mjs.
+import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import assert from 'node:assert/strict'
 import { preview } from 'vite'
@@ -189,11 +190,12 @@ try {
     await page.goto(url + 'blocks.html#5_1')
     await page.waitForFunction(() => document.querySelector('#matches').value === '5_1')
     await page.waitForSelector('#traces g')
+    await page.waitForSelector('#traces polygon[stroke="#bc4812"]', { state: 'attached' })
     assert((await page.locator('#traces polygon[stroke="#bc4812"]').count()) > 500)
     await page.click('#houseMix')
     const roofs = page.locator('#traces polygon[data-design]')
     await roofs.first().waitFor({ state: 'attached' })
-    const sheet = await (await page.request.get(url + 'cities/faisalabad/5_1.json')).json()
+    const sheet = JSON.parse(readFileSync('public/cities/faisalabad/5_1.json', 'utf8'))
     assert.equal(await roofs.count(), sheet.h.length)
     assert.equal(await roofs.first().getAttribute('data-design'), sheet.designs[sheet.h[0][0]])
     const chosen = page.locator('#traces polygon[data-individual]')
@@ -223,7 +225,7 @@ try {
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
     await page.click('#fullSheet')
     assert(await page.isHidden('#visitHouse'))
-    const survey = await (await page.request.get(url + 'cities/faisalabad/sheets.json')).json()
+    const survey = JSON.parse(readFileSync('public/cities/faisalabad/sheets.json', 'utf8'))
     const added = sheet.doors.slice(survey.sheets['5_1'].earlier)
     assert(added.length && added.length < sheet.doors.length)
     await page.click('#latest')
@@ -252,6 +254,7 @@ try {
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
     await page.goto(url + 'blocks.html?inspect#5_-4')
     await page.waitForSelector('#traces g')
+    await page.waitForSelector('#traces polygon[stroke="#992b83"]', { state: 'attached' })
     const flagged = page.locator('#traces polygon[stroke="#992b83"]')
     await flagged.first().waitFor()
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))

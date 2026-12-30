@@ -6,7 +6,7 @@ A stylized, interactive 3D map centred on Ghanta Ghar, 31.4187077° N, 73.079090
 
 ## Run
 
-Use Node 22.12 or later and a WebGL 2 browser.
+The frontend uses Vite 7, vanilla TypeScript, Three.js, HTML and CSS. Use Node 22.12 or later and a modern WebGL 2 browser with DecompressionStream support.
 
 ```sh
 npm ci
@@ -19,6 +19,16 @@ Open the URL printed by Vite. The gallery’s Explore links assume [port 5173](h
 - Select Faisalabad for the full overview. Click anywhere on the map to move there. Copper dots jump to featured views. The green outline is a reference boundary from [OpenStreetMap's Faisalabad City Tehsil](https://www.openstreetmap.org/relation/16108315).
 - Search with Ctrl/⌘ K for landmarks, streets, localities and shops, including selected Urdu names. Search results and featured views have direct links, such as [Kashmir Underpass](http://127.0.0.1:5173/?place=kashmir). Use Map layers → Copy camera link to save a precise camera pose, or open the same target in Google satellite imagery or Street View.
 - Press Play to orbit the current location. Drag, press Esc or use Pause to stop. Switch lighting with the sun button and turn on Local places from the layers menu.
+
+## Deploy
+
+Run `npm ci` and `npm run package` at the project root. This builds the site into `dist/`, checks every map tile against its source and verifies the contents of `city-atlas.zip`. Use `npm run preview` to test the result locally. The Python pipeline is only needed to regenerate source data.
+
+- For [Cloudflare Pages Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/), open Workers & Pages → Create application → Get started → Drag and drop your files. Name the project, upload `city-atlas.zip` and deploy. For updates, upload a fresh ZIP to the same project.
+- For automatic Git deployments, choose Git integration when creating the project. Set the build command to `npm run build` and output directory to `dist`. A Direct Upload project cannot switch to Git integration later.
+- On another static host, serve the contents of `dist/` at the domain root over HTTPS. Enable gzip or Brotli for HTML, CSS, JS and JSON. Serve the binary tile files as ordinary static files. The viewer decompresses them itself. Keep the license files and use the [cache rules](public/_headers) for hashed assets and city manifests. Hosts without support for `_headers` need equivalent rules in their own configuration.
+
+The viewer fetches nearby tiles on demand. The production build scales down the background textures and keeps the full building data. With Playwright and Chrome available, run `node scripts/check-bandwidth.mjs` after building to measure cold loads in the local production preview. It checks a 1 MB response body budget for the initial view and a sample street. Other locations and camera angles load different amounts.
 
 ## City tour
 

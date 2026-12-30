@@ -1,11 +1,12 @@
+import { openMap } from './map-data'
 const el = (id) => document.getElementById(id)
 const options = new URLSearchParams(location.search)
 const slug = encodeURIComponent(options.get('city') || 'faisalabad')
-const path = '/cities/' + slug + '/'
-const { radius, origin, name, sheets } = await (await fetch(path + 'sheets.json')).json()
+const data = await openMap(slug)
+const { radius, origin, name, sheets } = await data.read('sheets.json')
 const size = 2 * radius + 1,
   viewer = '/?city=' + slug + '&'
-const image = path + 'atlas.webp'
+const image = data.url('atlas.webp')
 const [lon, lat] = origin
 const styles = {
   lanes: 'Dense lanes',
@@ -83,8 +84,8 @@ function loadMap(key) {
   if (requested === key) return
   requested = key
   layer = tile = mix = null
-  fetch(path + key + '.json')
-    .then((r) => r.json())
+  data
+    .read(key + '.json')
     .then((data) => {
       if (key !== requested) return
       tile = data
@@ -390,7 +391,21 @@ function paint() {
       'stroke-width': 6,
     })
 }
+let loadingPlots = false
 function paintAerial(current) {
+  if (!plots && !loadingPlots && current.plots) {
+    loadingPlots = true
+    data
+      .read('plots.json')
+      .then((result) => {
+        plots = result
+        if (!houseMode || !sheets[active].houses) paint()
+      })
+      .catch(() => {
+        loadingPlots = false
+        el('note').textContent = 'Could not load plotted homes. Reopen this sheet to retry.'
+      })
+  }
   const used = new Set()
   function mark(kind, p) {
     used.add(kind)
@@ -456,7 +471,7 @@ for (const id of ['houseMix', 'aerialLayer', 'latest']) {
     focusCell(id === 'latest' ? undefined : cell)
   }
 }
-el('inspect').onclick = async () => {
+el('inspect').onclick = () => {
   field.hidden = !field.hidden
   el('map').hidden = !field.hidden
   el('inspect').textContent = field.hidden ? 'Inspect sheet' : 'City grid'
@@ -464,10 +479,6 @@ el('inspect').onclick = async () => {
   // Preserve hash-only sheet navigation in the original aerial view.
   if (field.hidden || houseMode) saveLayer()
   paint()
-  if (!field.hidden && !plots) {
-    plots = await (await fetch(path + 'plots.json')).json()
-    if (!houseMode || !sheets[active].houses) paint()
-  }
 }
 const sub = el('sub')
 sub.style.backgroundImage = 'url(' + image + ')'

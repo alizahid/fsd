@@ -46,7 +46,6 @@ const additions = areas.flatMap((a) => a.places)
 const order = city.placeOrder ?? []
 const rank = (p: Place) => (order.includes(p.model) ? order.indexOf(p.model) : order.length)
 city.landmarks = [...city.landmarks, ...additions].sort((a, b) => rank(a) - rank(b))
-export const base = '/cities/' + slug + '/'
 export type Index = {
   tiles: string[]
   roads: Street[]

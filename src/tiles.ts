@@ -3,7 +3,8 @@ import { homeHeight } from './housing/fringe'
 import { Homes } from './housing/streets'
 import { Gardens } from './housing'
 import * as T from 'three'
-import { city, base, type Tile, type Index, type Frontage, type Apron, type RoofRoom } from './cities'
+import type { MapData } from './map-data'
+import { city, type Tile, type Index, type Frontage, type Apron, type RoofRoom } from './cities'
 import { Batch, tree, release, random } from './geometry'
 
 import { Facades, decorate } from './buildings'
@@ -79,7 +80,10 @@ type Chunk = {
 export class Districts {
   private gardens?: Gardens
   chunks = new Map<string, Chunk>()
-  loading = new Set<string>()
+  loading = new Map<string, AbortController>()
+  private visible = new T.Frustum()
+  private bounds = new T.Box3()
+  private projection = new T.Matrix4()
   wanted = new Map<string, boolean>()
   available: Set<string>
   revision = 0
@@ -88,20 +92,35 @@ export class Districts {
     private scene: T.Scene,
     index: Index,
     private render: () => void,
+    private files: MapData,
   ) {
     if (city.blocks?.includes('abdullah')) this.gardens = new Gardens(scene)
     this.available = new Set(index.tiles)
   }
-  update(x: number, z: number, dist: number) {
-    const key = [Math.round(x / 50), Math.round(z / 50), Math.round(dist / 50)].join()
+  update(x: number, z: number, dist: number, camera: T.PerspectiveCamera) {
+    const key = [
+      Math.round(x / 50),
+      Math.round(z / 50),
+      Math.round(dist / 50),
+      dist >= 4000,
+      Math.round(camera.rotation.x * 24),
+      Math.round(camera.rotation.y * 24),
+      camera.aspect,
+    ].join()
     if (this.last === key) return
     this.revision++
     this.last = key
     // Keep nearby chunks warm when briefly crossing the overview threshold.
-    if (dist >= 4000) return
+    if (dist >= 4000) {
+      for (const request of this.loading.values()) request.abort()
+      return
+    }
+    this.visible.setFromProjectionMatrix(
+      this.projection.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse),
+    )
     this.gardens?.update(x, z, dist)
     this.wanted.clear()
-    const range = Math.min(3900, Math.max(460, dist * Math.max(1.65, (innerWidth / innerHeight) * 0.73)))
+    const range = Math.min(3900, Math.max(180, dist * Math.max(1.65, camera.aspect * 0.73)))
     const queue = []
     for (const id of this.available) {
       const [a, b] = id.split('_').map(Number)
@@ -109,9 +128,18 @@ export class Districts {
         dz = Math.max(0, Math.abs(z - b * 1000) - 500)
       const d = Math.hypot(dx, dz)
       if (d > range) continue
+      // Allow for shadows, roof height and a little movement between updates.
+      // Keep the immediate surroundings warm even while facing away.
+      if (d > 430) {
+        const pad = 500 + Math.max(130, dist * 0.12)
+        this.bounds.min.set(a * 1000 - pad, -50, b * 1000 - pad)
+        this.bounds.max.set(a * 1000 + pad, 180, b * 1000 + pad)
+        if (!this.visible.intersectsBox(this.bounds)) continue
+      }
       this.wanted.set(id, d < 430 && dist < 800)
       if (!this.chunks.has(id) && !this.loading.has(id)) queue.push({ id, d })
     }
+    for (const [id, request] of this.loading) if (!this.wanted.has(id)) request.abort()
     for (const [id, chunk] of this.chunks) {
       if (!this.wanted.has(id)) {
         release(chunk.group)
@@ -132,12 +160,11 @@ export class Districts {
       void this.load(id)
   }
   private async load(id: string) {
-    this.loading.add(id)
+    const request = new AbortController()
+    this.loading.set(id, request)
     try {
-      const res = await fetch(base + id + '.json')
-      if (!res.ok) throw Error(res.statusText)
-      const data: Tile = await res.json()
-      if (!this.wanted.has(id)) return
+      const data = await this.files.read<Tile>(id + '.json', request.signal)
+      if (request.signal.aborted || !this.wanted.has(id)) return
       const near = this.wanted.get(id)!
       const fronts = new Map((data.h ?? []).map((f) => [data.b[f[0]][1], f] as const))
       const group = build(data, near, fronts)
@@ -153,6 +180,7 @@ export class Districts {
       })
       this.scene.add(group)
     } catch (e) {
+      if (request.signal.aborted) return
       this.available.delete(id)
       console.error('Could not load map tile', id, e)
       document.querySelector('#error')!.textContent = 'Part of the map failed to load. Reload to retry.'

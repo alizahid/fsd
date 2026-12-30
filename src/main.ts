@@ -1,4 +1,5 @@
 import './style.css'
+import { openMap } from './map-data'
 import {
   createIcons,
   ChevronDown,
@@ -20,7 +21,7 @@ import {
   MapPin,
   Map as MapIcon,
 } from 'lucide'
-import { cities, city, slug, base, type Index } from './cities'
+import { cities, city, slug, type Index } from './cities'
 import { createViewer, $, type Mood } from './viewer'
 import { art } from './art'
 
@@ -99,7 +100,7 @@ document.addEventListener('keydown', (e) => {
   }
 })
 $('#cities').innerHTML =
-  `<h3>City overview</h3><button id="overview" aria-label="Jump to a point on the city map"><img draggable="false" alt="" src="${base}overview.png"><span></span></button><p>Choose a point or landmark · ${city.radiusKm * 2} km across</p><h3>Cities</h3>`
+  `<h3>City overview</h3><button id="overview" aria-label="Jump to a point on the city map"><img draggable="false" alt="" loading="lazy"><span></span></button><p>Choose a point or landmark · ${city.radiusKm * 2} km across</p><h3>Cities</h3>`
 for (const [id, c] of Object.entries(cities)) {
   const a = document.createElement('a')
   a.href = '?city=' + id
@@ -108,10 +109,10 @@ for (const [id, c] of Object.entries(cities)) {
   $('#cities').append(a)
 }
 async function start() {
-  const res = await fetch(base + 'index.json')
-  if (!res.ok) throw Error('Missing city data')
-  const index: Index = await res.json()
-  const viewer = createViewer(index)
+  const data = await openMap(slug)
+  $<HTMLImageElement>('#overview img').src = data.url('overview.png')
+  const index = await data.read<Index>('index.json')
+  const viewer = createViewer(index, data)
   $('#overview').onclick = (e) => {
     const rect = $('#overview').getBoundingClientRect()
     const size = 2000 * city.radiusKm

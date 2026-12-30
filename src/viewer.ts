@@ -3,7 +3,8 @@ import { installControls } from './controls'
 import { surfacePicker } from './picking'
 import { tour } from './housing/tour'
 import * as T from 'three'
-import { city, base, type Index, type Place } from './cities'
+import type { MapData } from './map-data'
+import { city, type Index, type Place } from './cities'
 import { Districts } from './tiles'
 import { landmarks } from './landmarks'
 
@@ -38,7 +39,7 @@ const roads = city.streets.map(([name, x, z]) => {
   $('#labels').append(el)
   return { el, x, z }
 })
-export function createViewer(index: Index) {
+export function createViewer(index: Index, data: MapData) {
   // A small label pool covers named roads outside the curated radial market.
   const areas = (city.districtLabels ?? []).map(([name, x, z]) => {
     const el = document.createElement('span')
@@ -104,7 +105,7 @@ export function createViewer(index: Index) {
     uv.setXY(i, 0.5 + uv.getX(i) / (extent * 2), 0.5 + uv.getY(i) / (extent * 2))
   const groundMaterial = new T.MeshStandardMaterial()
   if (city.sentinel) {
-    const texture = new T.TextureLoader().load(base + 'land.webp', () => invalidate())
+    const texture = new T.TextureLoader().load(data.url('land.webp'), () => invalidate())
     texture.colorSpace = T.SRGBColorSpace
     groundMaterial.map = texture
   }
@@ -139,7 +140,7 @@ export function createViewer(index: Index) {
   const { state, goal, camera: cam } = map
   let mood: Mood = 'Daylight',
     frame = 0
-  const districts = new Districts(scene, index, invalidate)
+  const districts = new Districts(scene, index, invalidate, data)
   const marker = document.createElement('button')
   marker.className = 'pin result'
   marker.hidden = true
@@ -460,7 +461,7 @@ export function createViewer(index: Index) {
     if (d > 2150 && !loadingAtlas) {
       loadingAtlas = true
       new T.TextureLoader().load(
-        base + 'atlas.webp',
+        data.url('atlas.webp'),
         (texture) => {
           texture.colorSpace = T.SRGBColorSpace
           texture.anisotropy = 4
@@ -476,7 +477,7 @@ export function createViewer(index: Index) {
     }
     atlas.visible = !!atlas.material.map && d > 2400
     atlas.material.opacity = clamp((d - 2400) / 1600, 0, 1)
-    districts.update(x, z, d)
+    districts.update(x, z, d, cam)
     // Camera rotation leaves the sun and geometry fixed.
     const nextShadow = [x, z, shadowRadius, mood, districts.revision, sun.castShadow].join()
     if (shadowKey !== nextShadow) {
