@@ -18,7 +18,7 @@ Open the URL printed by Vite. The gallery’s Explore links assume [port 5173](h
 - Drag to pan. Scroll, pinch or double-click to zoom at the pointer. Shift-double-click zooms out. The +/− buttons zoom at the centre. Right-drag, middle-drag, Ctrl-drag or Shift-drag to rotate and tilt around the point you grabbed. Shift-scroll rotates at the pointer. On a touchscreen, double-tap, pinch around the midpoint, twist to rotate or slide two fingers vertically to tilt. Zoom out to see the whole city. Use the compass to restore north. Use Q/E, arrows and +/− when the map has focus.
 - Select Faisalabad for the full overview. Click anywhere on the map to move there. Copper dots jump to featured views. The green outline is a reference boundary from [OpenStreetMap's Faisalabad City Tehsil](https://www.openstreetmap.org/relation/16108315).
 - Search with Ctrl/⌘ K for landmarks, streets, localities and shops, including selected Urdu names. Search results and featured views have direct links, such as [Kashmir Underpass](http://127.0.0.1:5173/?place=kashmir). Use Map layers → Copy camera link to save a precise camera pose, or open the same target in Google satellite imagery or Street View.
-- Press Play to orbit the current location. Drag, press Esc or use Pause to stop. Switch lighting with the sun button and turn on Local places from the layers menu.
+- Press Play to orbit the current location. Drag, press Esc or use Pause to stop. Open the sun menu to change scene lighting or choose an interface theme. Auto follows your device. Light and Dark are saved in this browser and also apply to the block review map. Turn on Local places from the layers menu.
 
 ## Deploy
 

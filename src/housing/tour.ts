@@ -57,8 +57,11 @@ export function tour(visit: (p: Place, key?: string) => void, redraw: () => void
     el.querySelector('small')!.textContent = title
     el.setAttribute('aria-label', title + ' tour')
     select.replaceChildren()
-    for (const [i, s] of stops.entries())
-      select.add(new Option(String(i + 1).padStart(2, '0') + '   ' + s.title, s.id))
+    const prefix = title + ' · '
+    for (const [i, s] of stops.entries()) {
+      const label = s.title.startsWith(prefix) ? s.title.slice(prefix.length) : s.title
+      select.add(new Option(String(i + 1).padStart(2, '0') + '   ' + label, s.id))
+    }
   }
   function go(index: number) {
     const s = stops[(index + stops.length) % stops.length]

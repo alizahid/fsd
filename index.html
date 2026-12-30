@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#fffdf7" />
+    <meta name="theme-color" content="#16181c" />
     <title>Faisalabad · City Atlas</title>
     <link rel="icon" href="/mark.svg" />
   </head>
@@ -18,7 +18,7 @@
       <header>
         <div class="anchor">
           <button class="panel" id="city" aria-label="Choose city" aria-expanded="false">
-            <img src="/mark.svg" alt="" width="42" height="42" /><span
+            <img src="/mark.svg" alt="" width="56" height="56" /><span
               ><strong></strong><small></small></span
             ><i data-icon="chevron-down"></i>
           </button>
@@ -42,10 +42,24 @@
             </div>
           </div>
           <div class="anchor">
-            <button class="panel square" id="light" aria-label="Lighting" title="Lighting">
+            <button
+              class="panel square"
+              id="light"
+              aria-label="Lighting and appearance"
+              title="Lighting and appearance"
+            >
               <i data-icon="sun"></i>
             </button>
-            <div class="menu panel" id="lighting" hidden><h3>Time of day</h3></div>
+            <div class="menu panel" id="lighting" hidden>
+              <h3>Interface</h3>
+              <div class="appearance" role="group" aria-label="Interface theme">
+                <button data-appearance="auto">Auto</button>
+                <button data-appearance="light">Light</button>
+                <button data-appearance="dark">Dark</button>
+              </div>
+              <h3>Time of day</h3>
+              <div id="moods"></div>
+            </div>
           </div>
           <div class="anchor">
             <button class="panel square" id="layers" aria-label="Map layers" title="Map layers">
@@ -80,18 +94,18 @@
             <text y="-12" text-anchor="middle" fill="currentColor" font-size="9" font-weight="800">
               N
             </text>
-            <path d="M0 -9L6 4L0 2L-6 4Z" fill="#d75636" />
-            <path d="M0 16L-6 4L0 6L6 4Z" fill="#405452" />
+            <path d="M0 -9L6 4L0 2L-6 4Z" fill="var(--accent)" />
+            <path d="M0 16L-6 4L0 6L6 4Z" fill="currentColor" />
           </svg>
         </button>
         <div class="panel stack">
           <button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
           <button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+          <button class="square" id="dimension" title="Switch map perspective">2D</button>
+          <button class="square" id="home" title="Reset view" aria-label="Reset view">
+            <i data-icon="scan"></i>
+          </button>
         </div>
-        <button class="panel square" id="dimension" title="Switch map perspective">2D</button>
-        <button class="panel square" id="home" title="Reset view" aria-label="Reset view">
-          <i data-icon="scan"></i>
-        </button>
         <button
           class="panel square"
           id="orbit"

@@ -1,3 +1,4 @@
+import './appearance'
 import './style.css'
 import { openMap } from './map-data'
 import {
@@ -51,6 +52,7 @@ const icon = (name: string) => '<i data-icon="' + name + '"></i>'
 document.title = city.name + ' · City Atlas'
 $('#city strong').textContent = city.name
 $('#city small').textContent = city.region
+$('kbd').textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K'
 let open: HTMLElement | undefined
 function close() {
   if (open) {
@@ -209,7 +211,7 @@ async function start() {
     ['#forward', 1],
   ] as const)
     $(id).onclick = () =>
-      strip.scrollBy({ left: direction * (strip.clientWidth * 0.84), behavior: 'smooth' })
+      strip.scrollBy({ left: direction * strip.clientWidth, behavior: 'smooth' })
   window.addEventListener('resize', updateDock)
   updateDock()
   const selected = city.landmarks.find(
@@ -245,14 +247,14 @@ async function start() {
     button.innerHTML = icon(symbol) + name + icon('check')
     button.setAttribute('aria-pressed', String(symbol === 'sun'))
     button.onclick = () => {
-      $('#lighting [aria-pressed=true]').setAttribute('aria-pressed', 'false')
+      $('#moods [aria-pressed=true]').setAttribute('aria-pressed', 'false')
       button.setAttribute('aria-pressed', 'true')
       $('#light').innerHTML = icon(symbol)
       drawIcons()
       viewer.light(name as Mood)
       close()
     }
-    $('#lighting').append(button)
+    $('#moods').append(button)
   }
   input.oninput = () => {
     const clean = (s: string) =>

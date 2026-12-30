@@ -1,3 +1,4 @@
+import './appearance'
 import { openMap } from './map-data'
 const el = (id) => document.getElementById(id)
 const options = new URLSearchParams(location.search)

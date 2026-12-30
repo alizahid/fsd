@@ -1,0 +1,44 @@
+@font-face {
+  font-family: Manrope;
+  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  font-family: Manrope, sans-serif;
+  font-weight: 600;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --ink: light-dark(#191b1e, #f5f6f7);
+  --muted: light-dark(#5a6068, #b6bdc6);
+  --panel: light-dark(#fff, #1c1e22);
+  --inset: light-dark(#f2f3f4, #292c32);
+  --line: light-dark(#dfe1e4, #3a3e45);
+  --hover: light-dark(#eceff1, #34383f);
+  --accent: #ff6335;
+  --link: light-dark(#ae330e, #ff946f);
+  --graphite: #16181c;
+  --shadow:
+    0 0 0 1px #1317201c, 0 2px 4px #11142024, 0 9px 18px -5px #10121b42, 0 20px 42px -13px #11162140;
+  --raised: 0 0 0 1px #12172124, 0 4px 8px #10162124, 0 16px 38px -6px #0b101e55;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+::selection {
+  color: #111;
+  background: #ffae92;
+}
