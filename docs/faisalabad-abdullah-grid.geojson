@@ -1,0 +1,1568 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/39/-21",
+        "center": [
+          73.1622499,
+          31.4556846
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4556846,73.1622499,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4556846,73.1622499",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=7900,-4100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=7900,-4100,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Qatar Supermarket",
+            "point": [
+              73.1612183,
+              31.4546114
+            ],
+            "search": "https://www.google.com/maps/search/Qatar%20Supermarket%20Faisalabad/@31.4556846,73.1622499,17z",
+            "overlap": true
+          },
+          {
+            "title": "Qatar Pharmacy",
+            "point": [
+              73.1615025,
+              31.4547016
+            ],
+            "search": "https://www.google.com/maps/search/Qatar%20Pharmacy%20Faisalabad/@31.4556846,73.1622499,17z",
+            "overlap": true
+          },
+          {
+            "title": "HABBITS CAFE",
+            "point": [
+              73.1621025,
+              31.4561626
+            ],
+            "search": "https://www.google.com/maps/search/HABBITS%20CAFE%20Faisalabad/@31.4556846,73.1622499,17z",
+            "overlap": false
+          },
+          {
+            "title": "McDonald’s · Canal",
+            "point": [
+              73.1620499,
+              31.4547781
+            ],
+            "search": "https://www.google.com/maps/search/McDonald%E2%80%99s%20%C2%B7%20Canal%20Faisalabad/@31.4556846,73.1622499,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1633025,
+              31.4565865
+            ],
+            [
+              73.1611972,
+              31.4565865
+            ],
+            [
+              73.1611972,
+              31.4547827
+            ],
+            [
+              73.1633025,
+              31.4547827
+            ],
+            [
+              73.1633025,
+              31.4565865
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/40/-21",
+        "center": [
+          73.1643552,
+          31.4556846
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4556846,73.1643552,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4556846,73.1643552",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-4100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-4100,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "KFC · Canal Road",
+            "point": [
+              73.1646977,
+              31.45576
+            ],
+            "search": "https://www.google.com/maps/search/KFC%20%C2%B7%20Canal%20Road%20Faisalabad/@31.4556846,73.1643552,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1654078,
+              31.4565865
+            ],
+            [
+              73.1633025,
+              31.4565865
+            ],
+            [
+              73.1633025,
+              31.4547827
+            ],
+            [
+              73.1654078,
+              31.4547827
+            ],
+            [
+              73.1654078,
+              31.4565865
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/39/-20",
+        "center": [
+          73.1622499,
+          31.4538809
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4538809,73.1622499,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4538809,73.1622499",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=7900,-3900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=7900,-3900,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Jamia Masjid Raza Garden",
+            "point": [
+              73.1609235,
+              31.4542236
+            ],
+            "search": "https://www.google.com/maps/search/Jamia%20Masjid%20Raza%20Garden%20Faisalabad/@31.4538809,73.1622499,17z",
+            "overlap": true
+          },
+          {
+            "title": "Regent Bakers & Sweets",
+            "point": [
+              73.1608919,
+              31.4544941
+            ],
+            "search": "https://www.google.com/maps/search/Regent%20Bakers%20%26%20Sweets%20Faisalabad/@31.4538809,73.1622499,17z",
+            "overlap": true
+          },
+          {
+            "title": "Qatar Supermarket",
+            "point": [
+              73.1612183,
+              31.4546114
+            ],
+            "search": "https://www.google.com/maps/search/Qatar%20Supermarket%20Faisalabad/@31.4538809,73.1622499,17z",
+            "overlap": false
+          },
+          {
+            "title": "Qatar Pharmacy",
+            "point": [
+              73.1615025,
+              31.4547016
+            ],
+            "search": "https://www.google.com/maps/search/Qatar%20Pharmacy%20Faisalabad/@31.4538809,73.1622499,17z",
+            "overlap": false
+          },
+          {
+            "title": "McDonald’s · Canal",
+            "point": [
+              73.1620499,
+              31.4547781
+            ],
+            "search": "https://www.google.com/maps/search/McDonald%E2%80%99s%20%C2%B7%20Canal%20Faisalabad/@31.4538809,73.1622499,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1633025,
+              31.4547827
+            ],
+            [
+              73.1611972,
+              31.4547827
+            ],
+            [
+              73.1611972,
+              31.452979
+            ],
+            [
+              73.1633025,
+              31.452979
+            ],
+            [
+              73.1633025,
+              31.4547827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/40/-20",
+        "center": [
+          73.1643552,
+          31.4538809
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4538809,73.1643552,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4538809,73.1643552",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3900,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1654078,
+              31.4547827
+            ],
+            [
+              73.1633025,
+              31.4547827
+            ],
+            [
+              73.1633025,
+              31.452979
+            ],
+            [
+              73.1654078,
+              31.452979
+            ],
+            [
+              73.1654078,
+              31.4547827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/41/-20",
+        "center": [
+          73.1664605,
+          31.4538809
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4538809,73.1664605,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4538809,73.1664605",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3900,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Zia Colony",
+            "point": [
+              73.1677342,
+              31.4550353
+            ],
+            "search": "https://www.google.com/maps/search/Zia%20Colony%20Faisalabad/@31.4538809,73.1664605,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1675131,
+              31.4547827
+            ],
+            [
+              73.1654078,
+              31.4547827
+            ],
+            [
+              73.1654078,
+              31.452979
+            ],
+            [
+              73.1675131,
+              31.452979
+            ],
+            [
+              73.1675131,
+              31.4547827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-20",
+        "center": [
+          73.1685658,
+          31.4538809
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4538809,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4538809,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3900,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Zia Colony",
+            "point": [
+              73.1677342,
+              31.4550353
+            ],
+            "search": "https://www.google.com/maps/search/Zia%20Colony%20Faisalabad/@31.4538809,73.1685658,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.4547827
+            ],
+            [
+              73.1675131,
+              31.4547827
+            ],
+            [
+              73.1675131,
+              31.452979
+            ],
+            [
+              73.1696184,
+              31.452979
+            ],
+            [
+              73.1696184,
+              31.4547827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/43/-20",
+        "center": [
+          73.1706711,
+          31.4538809
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4538809,73.1706711,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4538809,73.1706711",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3900,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Amina Block",
+            "point": [
+              73.1711374,
+              31.4528836
+            ],
+            "search": "https://www.google.com/maps/search/Amina%20Block%20Faisalabad/@31.4538809,73.1706711,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1717237,
+              31.4547827
+            ],
+            [
+              73.1696184,
+              31.4547827
+            ],
+            [
+              73.1696184,
+              31.452979
+            ],
+            [
+              73.1717237,
+              31.452979
+            ],
+            [
+              73.1717237,
+              31.4547827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/44/-20",
+        "center": [
+          73.1727764,
+          31.4538809
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4538809,73.1727764,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4538809,73.1727764",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3900,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.173829,
+              31.4547827
+            ],
+            [
+              73.1717237,
+              31.4547827
+            ],
+            [
+              73.1717237,
+              31.452979
+            ],
+            [
+              73.173829,
+              31.452979
+            ],
+            [
+              73.173829,
+              31.4547827
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/41/-19",
+        "center": [
+          73.1664605,
+          31.4520771
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4520771,73.1664605,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4520771,73.1664605",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3700,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3700,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.1676454,
+              31.4514148
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4520771,73.1664605,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1675131,
+              31.452979
+            ],
+            [
+              73.1654078,
+              31.452979
+            ],
+            [
+              73.1654078,
+              31.4511752
+            ],
+            [
+              73.1675131,
+              31.4511752
+            ],
+            [
+              73.1675131,
+              31.452979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-19",
+        "center": [
+          73.1685658,
+          31.4520771
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4520771,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4520771,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3700,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3700,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.168471,
+              31.4514097
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4520771,73.1685658,17z",
+            "overlap": false
+          },
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.1676454,
+              31.4514148
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4520771,73.1685658,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.452979
+            ],
+            [
+              73.1675131,
+              31.452979
+            ],
+            [
+              73.1675131,
+              31.4511752
+            ],
+            [
+              73.1696184,
+              31.4511752
+            ],
+            [
+              73.1696184,
+              31.452979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/43/-19",
+        "center": [
+          73.1706711,
+          31.4520771
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4520771,73.1706711,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4520771,73.1706711",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3700,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3700,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Amina Block",
+            "point": [
+              73.1711374,
+              31.4528836
+            ],
+            "search": "https://www.google.com/maps/search/Amina%20Block%20Faisalabad/@31.4520771,73.1706711,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1717237,
+              31.452979
+            ],
+            [
+              73.1696184,
+              31.452979
+            ],
+            [
+              73.1696184,
+              31.4511752
+            ],
+            [
+              73.1717237,
+              31.4511752
+            ],
+            [
+              73.1717237,
+              31.452979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/44/-19",
+        "center": [
+          73.1727764,
+          31.4520771
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4520771,73.1727764,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4520771,73.1727764",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3700,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3700,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.173829,
+              31.452979
+            ],
+            [
+              73.1717237,
+              31.452979
+            ],
+            [
+              73.1717237,
+              31.4511752
+            ],
+            [
+              73.173829,
+              31.4511752
+            ],
+            [
+              73.173829,
+              31.452979
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/40/-18",
+        "center": [
+          73.1643552,
+          31.4502734
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4502734,73.1643552,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4502734,73.1643552",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3500,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3500,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1654078,
+              31.4511752
+            ],
+            [
+              73.1633025,
+              31.4511752
+            ],
+            [
+              73.1633025,
+              31.4493715
+            ],
+            [
+              73.1654078,
+              31.4493715
+            ],
+            [
+              73.1654078,
+              31.4511752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/41/-18",
+        "center": [
+          73.1664605,
+          31.4502734
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4502734,73.1664605,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4502734,73.1664605",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3500,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3500,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.1676454,
+              31.4514148
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4502734,73.1664605,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1675131,
+              31.4511752
+            ],
+            [
+              73.1654078,
+              31.4511752
+            ],
+            [
+              73.1654078,
+              31.4493715
+            ],
+            [
+              73.1675131,
+              31.4493715
+            ],
+            [
+              73.1675131,
+              31.4511752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-18",
+        "center": [
+          73.1685658,
+          31.4502734
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4502734,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4502734,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3500,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3500,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.168471,
+              31.4514097
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4502734,73.1685658,17z",
+            "overlap": true
+          },
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.1676454,
+              31.4514148
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4502734,73.1685658,17z",
+            "overlap": true
+          },
+          {
+            "title": "Ayesha Block",
+            "point": [
+              73.1687388,
+              31.4497775
+            ],
+            "search": "https://www.google.com/maps/search/Ayesha%20Block%20Faisalabad/@31.4502734,73.1685658,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.4511752
+            ],
+            [
+              73.1675131,
+              31.4511752
+            ],
+            [
+              73.1675131,
+              31.4493715
+            ],
+            [
+              73.1696184,
+              31.4493715
+            ],
+            [
+              73.1696184,
+              31.4511752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/43/-18",
+        "center": [
+          73.1706711,
+          31.4502734
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4502734,73.1706711,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4502734,73.1706711",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3500,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3500,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1717237,
+              31.4511752
+            ],
+            [
+              73.1696184,
+              31.4511752
+            ],
+            [
+              73.1696184,
+              31.4493715
+            ],
+            [
+              73.1717237,
+              31.4493715
+            ],
+            [
+              73.1717237,
+              31.4511752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/44/-18",
+        "center": [
+          73.1727764,
+          31.4502734
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4502734,73.1727764,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4502734,73.1727764",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3500,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3500,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.173829,
+              31.4511752
+            ],
+            [
+              73.1717237,
+              31.4511752
+            ],
+            [
+              73.1717237,
+              31.4493715
+            ],
+            [
+              73.173829,
+              31.4493715
+            ],
+            [
+              73.173829,
+              31.4511752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/40/-17",
+        "center": [
+          73.1643552,
+          31.4484696
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4484696,73.1643552,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4484696,73.1643552",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3300,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3300,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1654078,
+              31.4493715
+            ],
+            [
+              73.1633025,
+              31.4493715
+            ],
+            [
+              73.1633025,
+              31.4475677
+            ],
+            [
+              73.1654078,
+              31.4475677
+            ],
+            [
+              73.1654078,
+              31.4493715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/41/-17",
+        "center": [
+          73.1664605,
+          31.4484696
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4484696,73.1664605,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4484696,73.1664605",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3300,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3300,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Seven Herbal Cosmetics",
+            "point": [
+              73.1667552,
+              31.447721
+            ],
+            "search": "https://www.google.com/maps/search/Seven%20Herbal%20Cosmetics%20Faisalabad/@31.4484696,73.1664605,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1675131,
+              31.4493715
+            ],
+            [
+              73.1654078,
+              31.4493715
+            ],
+            [
+              73.1654078,
+              31.4475677
+            ],
+            [
+              73.1675131,
+              31.4475677
+            ],
+            [
+              73.1675131,
+              31.4493715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-17",
+        "center": [
+          73.1685658,
+          31.4484696
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4484696,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4484696,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3300,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3300,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Abdullah Gardens",
+            "point": [
+              73.1685236,
+              31.4489386
+            ],
+            "search": "https://www.google.com/maps/search/Abdullah%20Gardens%20Faisalabad/@31.4484696,73.1685658,17z",
+            "overlap": false
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.4493715
+            ],
+            [
+              73.1675131,
+              31.4493715
+            ],
+            [
+              73.1675131,
+              31.4475677
+            ],
+            [
+              73.1696184,
+              31.4475677
+            ],
+            [
+              73.1696184,
+              31.4493715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/43/-17",
+        "center": [
+          73.1706711,
+          31.4484696
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4484696,73.1706711,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4484696,73.1706711",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3300,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3300,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1717237,
+              31.4493715
+            ],
+            [
+              73.1696184,
+              31.4493715
+            ],
+            [
+              73.1696184,
+              31.4475677
+            ],
+            [
+              73.1717237,
+              31.4475677
+            ],
+            [
+              73.1717237,
+              31.4493715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/44/-17",
+        "center": [
+          73.1727764,
+          31.4484696
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4484696,73.1727764,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4484696,73.1727764",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3300,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3300,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.173829,
+              31.4493715
+            ],
+            [
+              73.1717237,
+              31.4493715
+            ],
+            [
+              73.1717237,
+              31.4475677
+            ],
+            [
+              73.173829,
+              31.4475677
+            ],
+            [
+              73.173829,
+              31.4493715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/40/-16",
+        "center": [
+          73.1643552,
+          31.4466659
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4466659,73.1643552,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4466659,73.1643552",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8100,-3100,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1654078,
+              31.4475677
+            ],
+            [
+              73.1633025,
+              31.4475677
+            ],
+            [
+              73.1633025,
+              31.445764
+            ],
+            [
+              73.1654078,
+              31.445764
+            ],
+            [
+              73.1654078,
+              31.4475677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/41/-16",
+        "center": [
+          73.1664605,
+          31.4466659
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4466659,73.1664605,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4466659,73.1664605",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-3100,-0.7,0.72,330,3",
+        "candidates": [
+          {
+            "title": "Seven Herbal Cosmetics",
+            "point": [
+              73.1667552,
+              31.447721
+            ],
+            "search": "https://www.google.com/maps/search/Seven%20Herbal%20Cosmetics%20Faisalabad/@31.4466659,73.1664605,17z",
+            "overlap": true
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1675131,
+              31.4475677
+            ],
+            [
+              73.1654078,
+              31.4475677
+            ],
+            [
+              73.1654078,
+              31.445764
+            ],
+            [
+              73.1675131,
+              31.445764
+            ],
+            [
+              73.1675131,
+              31.4475677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-16",
+        "center": [
+          73.1685658,
+          31.4466659
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4466659,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4466659,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-3100,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.4475677
+            ],
+            [
+              73.1675131,
+              31.4475677
+            ],
+            [
+              73.1675131,
+              31.445764
+            ],
+            [
+              73.1696184,
+              31.445764
+            ],
+            [
+              73.1696184,
+              31.4475677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/43/-16",
+        "center": [
+          73.1706711,
+          31.4466659
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4466659,73.1706711,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4466659,73.1706711",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-3100,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1717237,
+              31.4475677
+            ],
+            [
+              73.1696184,
+              31.4475677
+            ],
+            [
+              73.1696184,
+              31.445764
+            ],
+            [
+              73.1717237,
+              31.445764
+            ],
+            [
+              73.1717237,
+              31.4475677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/44/-16",
+        "center": [
+          73.1727764,
+          31.4466659
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4466659,73.1727764,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4466659,73.1727764",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3100,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8900,-3100,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.173829,
+              31.4475677
+            ],
+            [
+              73.1717237,
+              31.4475677
+            ],
+            [
+              73.1717237,
+              31.445764
+            ],
+            [
+              73.173829,
+              31.445764
+            ],
+            [
+              73.173829,
+              31.4475677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/41/-15",
+        "center": [
+          73.1664605,
+          31.4448621
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4448621,73.1664605,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4448621,73.1664605",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-2900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8300,-2900,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1675131,
+              31.445764
+            ],
+            [
+              73.1654078,
+              31.445764
+            ],
+            [
+              73.1654078,
+              31.4439602
+            ],
+            [
+              73.1675131,
+              31.4439602
+            ],
+            [
+              73.1675131,
+              31.445764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-15",
+        "center": [
+          73.1685658,
+          31.4448621
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4448621,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4448621,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-2900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-2900,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.445764
+            ],
+            [
+              73.1675131,
+              31.445764
+            ],
+            [
+              73.1675131,
+              31.4439602
+            ],
+            [
+              73.1696184,
+              31.4439602
+            ],
+            [
+              73.1696184,
+              31.445764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/43/-15",
+        "center": [
+          73.1706711,
+          31.4448621
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4448621,73.1706711,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4448621,73.1706711",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-2900,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8700,-2900,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1717237,
+              31.445764
+            ],
+            [
+              73.1696184,
+              31.445764
+            ],
+            [
+              73.1696184,
+              31.4439602
+            ],
+            [
+              73.1717237,
+              31.4439602
+            ],
+            [
+              73.1717237,
+              31.445764
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "faisalabad/42/-14",
+        "center": [
+          73.1685658,
+          31.4430583
+        ],
+        "buffer_m": 30,
+        "satellite": "https://www.google.com/maps/@31.4430583,73.1685658,19z/data=!3m1!1e3",
+        "street": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.4430583,73.1685658",
+        "plan": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-2700,0,1.570786,388.6,0",
+        "oblique": "http://127.0.0.1:5173/?city=faisalabad&camera=8500,-2700,-0.7,0.72,330,3",
+        "candidates": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1696184,
+              31.4439602
+            ],
+            [
+              73.1675131,
+              31.4439602
+            ],
+            [
+              73.1675131,
+              31.4421565
+            ],
+            [
+              73.1696184,
+              31.4421565
+            ],
+            [
+              73.1696184,
+              31.4439602
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

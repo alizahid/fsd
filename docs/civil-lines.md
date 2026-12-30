@@ -1,0 +1,7 @@
+# Civil Lines
+
+[Main campus](http://127.0.0.1:5173/?place=dps) · [Lyallpur Golf Club](http://127.0.0.1:5173/?place=golf) · [Models](../src/blocks/civil-lines.ts) · [Masks and cameras](../blocks/civil-lines.json)
+
+The [school's main campus page](https://dpsfsd.edu.pk/faisalabad.html) identifies the school. The [overhead view](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=73.080354,31.43404,73.08753,31.43891&bboxSR=4326&imageSR=3857&size=1220,960&format=jpg&f=image) shows a partial oval with a straight, tree-lined southeast edge. The diagonal boundary separates the field from the long strips of the [golf course](https://mapcarta.com/N7968770778). The parallel fairways in the model follow that diagonal, with gaps for the adjacent stadium. The golf outline comes from the project's OpenStreetMap extract.
+
+The school model replaces a group of joined and missing roof detections. It follows the western and northern academic wings, the bend of the access drive and the pale dome next to the central approach. The cricket strip follows the diagonal visible in the field. The oval, block lengths and entrance locations are approximate. The red brick elevations, window ranks, dome profile, activity on the field and individual trees are illustrative. Greens, flags and bunkers indicate the use of the golf grounds. The actual hole layout and imagery acquisition dates remain unverified.

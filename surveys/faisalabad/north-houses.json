@@ -1,0 +1,477 @@
+{
+  "1_-12": [
+    "Vacant grid beside the diagonal divided road. Too few occupied plots for a neighbourhood style.",
+    "plain"
+  ],
+  "2_-12": [
+    "The compact settlement wraps around a bare wedge. Differentiate the tight western lanes and the straighter southeast edge.",
+    "court",
+    ["old", 8, 346, 120, 219, 344, 457, 269, 589],
+    ["brick", 285, 644, 471, 535, 663, 736, 582, 816, 347, 743]
+  ],
+  "3_-12": [
+    "Only small courts west of the straight northbound road. Keep the agricultural plots and oblong yards neutral.",
+    "plain",
+    ["court", 426, 537, 526, 412, 630, 485, 477, 687, 397, 667]
+  ],
+  "-2_-11": [
+    "Three groups stand apart in the planted strips. Short narrow roof bands at the top contrast with wider spaced plots around the central junction.",
+    "plain",
+    ["terrace", 415, 0, 995, 0, 908, 275, 587, 159],
+    ["villa", 693, 535, 780, 269, 1000, 356, 1000, 683],
+    ["court", 308, 556, 712, 709, 619, 894, 263, 768]
+  ],
+  "-1_-11": [
+    "Loops separate the scattered western roofs from a regular east-side extension and a narrower strip along its lower edge.",
+    "plain",
+    ["villa", 688, 595, 776, 286, 1000, 372, 1000, 861, 746, 781],
+    ["terrace", 433, 682, 644, 582, 708, 782, 1000, 894, 1000, 1000, 424, 844]
+  ],
+  "1_-11": [
+    "Graded parallel streets continue across the sheet. Widely separated roofs provide too little evidence to weight a particular façade.",
+    "plain"
+  ],
+  "2_-11": [
+    "A tiny southern tip of the adjoining roof cluster crosses into this field sheet. The diagonal route and fallow blocks stay neutral.",
+    "plain",
+    ["brick", 882, 1000, 952, 866, 1000, 907, 1000, 1000]
+  ],
+  "3_-11": [
+    "The road down the centre splits the narrower west-bank lanes from compounds spreading east into fields.",
+    "plain",
+    ["brick", 111, 1000, 225, 893, 283, 931, 399, 807, 459, 862, 456, 1000],
+    ["court", 468, 1000, 476, 889, 627, 773, 687, 866, 577, 1000]
+  ],
+  "-2_-10": [
+    "A dense strip enters at lower right. Avoid the independent large roofs across the divided highway.",
+    "plain",
+    ["terrace", 722, 1000, 810, 751, 1000, 807, 1000, 1000],
+    ["brick", 812, 744, 881, 560, 1000, 604, 1000, 792]
+  ],
+  "-1_-10": [
+    "Repeated small plots at bottom left are separated from loose compounds near the bend by sizable industrial roofs.",
+    "plain",
+    ["terrace", 0, 778, 311, 911, 286, 1000, 0, 1000],
+    ["court", 125, 449, 198, 266, 324, 330, 311, 385, 499, 452, 524, 583],
+    ["brick", 686, 377, 747, 239, 937, 382, 1000, 451, 995, 535]
+  ],
+  "0_-10": [
+    "Strong diagonal split between the open junction and the built-up southeast. Separate the long narrow central blocks from the broken outer edge.",
+    "brick",
+    ["plain", 0, 0, 864, 0, 445, 466, 326, 494, 0, 843],
+    ["terrace", 391, 750, 795, 318, 1000, 198, 1000, 530, 578, 946],
+    ["old", 565, 1000, 776, 785, 968, 580, 1000, 570, 1000, 785, 826, 1000]
+  ],
+  "1_-10": [
+    "Roof strips run at right angles into cultivated parcels. Weight the continuous inner diamond separately from outer fingers with gaps.",
+    "plain",
+    ["old", 0, 134, 162, 0, 376, 215, 152, 482, 0, 318],
+    ["terrace", 0, 349, 219, 579, 381, 399, 456, 511, 230, 757, 0, 547],
+    ["brick", 0, 558, 428, 981, 269, 988, 131, 869, 0, 924],
+    ["court", 161, 493, 390, 220, 458, 263, 358, 393, 218, 560]
+  ],
+  "2_-10": [
+    "A regular square projects into the western fields. Tighter contiguous bands continue east, thinning toward an open southern clearing.",
+    "plain",
+    ["terrace", 266, 404, 526, 180, 660, 319, 721, 253, 836, 343, 536, 621],
+    ["old", 633, 564, 1000, 178, 1000, 679, 890, 774],
+    ["brick", 512, 872, 636, 704, 845, 829, 1000, 722, 1000, 1000, 600, 1000]
+  ],
+  "3_-10": [
+    "A near-vertical road cuts two diagonal grids. The compact west-side core breaks at a green and open pocket, with wider spacing southeast.",
+    "brick",
+    ["old", 0, 0, 286, 0, 400, 232, 210, 404, 0, 631],
+    ["terrace", 415, 397, 516, 0, 694, 0, 1000, 318, 1000, 570, 676, 265, 456, 536],
+    ["court", 0, 809, 195, 753, 352, 648, 334, 1000, 0, 1000],
+    ["terrace", 350, 1000, 385, 788, 589, 573, 663, 695, 442, 942]
+  ],
+  "-2_-9": [
+    "Closely packed sheds occupy the southwest. Limit residential cues to ribbon streets above and east of that mass.",
+    "plain",
+    ["brick", 0, 104, 378, 208, 550, 52, 482, 259, 0, 234],
+    ["terrace", 548, 277, 701, 0, 1000, 0, 1000, 185, 850, 179, 783, 302],
+    ["court", 712, 320, 952, 403, 931, 769, 728, 711]
+  ],
+  "-1_-9": [
+    "The northwest roof mat has small regular lines either side of a road. The central and lower sheds have much larger spans.",
+    "plain",
+    ["old", 0, 0, 189, 0, 487, 135, 463, 303, 0, 205],
+    ["brick", 0, 220, 401, 315, 357, 368, 0, 364],
+    ["terrace", 844, 687, 899, 502, 1000, 422, 1000, 639, 884, 811]
+  ],
+  "0_-9": [
+    "Two circles anchor an angled, relatively spacious street plan south of the nearly horizontal road. Keep the long roofs along that road neutral.",
+    "plain",
+    ["villa", 253, 839, 461, 610, 657, 667, 856, 609, 932, 679, 891, 929, 611, 811, 376, 927],
+    ["classic", 531, 982, 644, 915, 797, 907, 824, 1000, 531, 1000],
+    ["terrace", 0, 0, 396, 0, 174, 292, 0, 93],
+    ["brick", 0, 404, 149, 485, 0, 636]
+  ],
+  "1_-9": [
+    "Most repeating roofs are grouped around broad hardstands or flanked by fields. A separate short row sits northwest of the diagonal lane.",
+    "plain",
+    ["court", 82, 347, 158, 221, 275, 324, 188, 415]
+  ],
+  "2_-9": [
+    "The water bend and adjacent industrial yards split the sheet. Retain wider house groups low in the southeast apart from the small northeast strip.",
+    "plain",
+    ["terrace", 406, 1000, 447, 756, 632, 602, 975, 766, 1000, 1000],
+    ["brick", 612, 133, 829, 0, 1000, 0, 1000, 429, 836, 346]
+  ],
+  "-2_-8": [
+    "A tight triangular settlement at bottom left contrasts with larger plots around the oval green northeast and the irregular west-side streets.",
+    "plain",
+    ["old", 52, 1000, 215, 647, 356, 1000],
+    ["villa", 523, 317, 632, 144, 894, 41, 1000, 204, 1000, 558, 704, 471],
+    ["terrace", 114, 295, 324, 257, 394, 375, 228, 616],
+    ["brick", 748, 999, 845, 887, 1000, 944, 1000, 1000]
+  ],
+  "-1_-8": [
+    "The watercourse separates regular dense lanes on its west bank from a narrower diagonal band east. Distinguish the coarser northern plots.",
+    "plain",
+    ["terrace", 69, 272, 210, 0, 551, 0, 438, 395],
+    ["old", 236, 753, 357, 463, 554, 458, 640, 727, 570, 838, 368, 710],
+    ["brick", 143, 1000, 231, 762, 560, 847, 539, 1000],
+    ["terrace", 595, 508, 841, 267, 962, 445, 753, 796, 657, 718]
+  ],
+  "0_-8": [
+    "The compact rectilinear grid north of the tree belt changes angle and plot spacing near the broad diagonal. Use more framed houses east and larger moulded fronts around the northern planted plots.",
+    "terrace",
+    ["classic", 33, 0, 816, 0, 792, 180, 501, 195, 433, 104, 204, 172, 34, 191],
+    ["villa", 564, 333, 735, 185, 877, 276, 924, 814, 745, 971, 471, 592],
+    ["plain", 0, 543, 350, 534, 445, 1000, 0, 1000]
+  ],
+  "1_-8": [
+    "Leave the long ribbed sheds and canal-side fields unweighted. The near-vertical ribbon of fine roofs joins a denser southern band.",
+    "plain",
+    ["brick", 679, 322, 747, 357, 755, 818, 682, 866],
+    ["court", 319, 673, 570, 383, 679, 536, 444, 767],
+    ["terrace", 363, 1000, 492, 883, 702, 965, 846, 863, 1000, 879, 1000, 1000]
+  ],
+  "2_-8": [
+    "The open square inside the diagonal housing grid breaks up the central run. Wider northern plots and tight little southeastern lanes have different spacing.",
+    "terrace",
+    ["villa", 532, 0, 1000, 0, 858, 266, 669, 210],
+    ["classic", 319, 346, 502, 282, 621, 446, 472, 598, 330, 523],
+    ["plain", 629, 554, 838, 298, 1000, 297, 1000, 550, 767, 592],
+    ["brick", 489, 1000, 664, 715, 844, 616, 1000, 774, 1000, 1000]
+  ],
+  "7_-8": [
+    "Only two compact settlement edges cross the diagonal fields. Keep the isolated central yard and unoccupied street traces neutral.",
+    "plain",
+    ["old", 35, 0, 623, 0, 365, 255],
+    ["court", 590, 910, 815, 738, 1000, 787, 1000, 1000, 717, 1000]
+  ],
+  "-2_-7": [
+    "The planted grid gives way to narrow parallel rows at top left. House spacing expands on the approach to the circle at right.",
+    "plain",
+    ["terrace", 0, 0, 398, 0, 214, 463, 0, 478],
+    ["villa", 517, 301, 837, 470, 705, 821, 479, 726, 582, 495, 425, 435],
+    ["classic", 258, 775, 724, 847, 677, 1000, 381, 1000, 387, 896, 219, 847],
+    ["brick", 0, 622, 95, 680, 45, 925, 0, 977]
+  ],
+  "-1_-7": [
+    "A dense, uneven central patch meets much straighter eastward lanes. Keep the open and broad-roofed corners conservative.",
+    "terrace",
+    ["old", 0, 306, 234, 186, 534, 307, 493, 607, 154, 686, 0, 611],
+    ["brick", 558, 397, 1000, 519, 1000, 680, 710, 608, 581, 906, 520, 743],
+    ["plain", 478, 0, 1000, 0, 1000, 506, 719, 412, 720, 244, 501, 175],
+    ["plain", 0, 712, 289, 781, 557, 876, 510, 1000, 0, 1000]
+  ],
+  "0_-7": [
+    "A triangular packet of tiny roofs sits above the broad western yards. Across the dark channel the small plots nearly fill a diagonal grid.",
+    "terrace",
+    ["old", 112, 68, 376, 183, 309, 439, 181, 406],
+    ["plain", 0, 448, 321, 450, 389, 223, 490, 359, 417, 841, 0, 998],
+    ["brick", 459, 823, 569, 502, 686, 398, 757, 636, 544, 931],
+    ["old", 584, 1000, 771, 753, 1000, 503, 1000, 1000]
+  ],
+  "1_-7": [
+    "Large regular blocks curve around the formal centre. The tighter rings of houses at the margins break from the central pattern.",
+    "villa",
+    ["plain", 0, 0, 339, 0, 180, 313, 50, 359],
+    ["classic", 370, 345, 623, 108, 764, 227, 535, 463, 657, 573, 498, 694, 351, 586],
+    ["terrace", 0, 460, 270, 693, 374, 769, 228, 1000, 0, 1000],
+    ["terrace", 714, 0, 1000, 0, 1000, 241]
+  ],
+  "2_-7": [
+    "Three diagonal bands are separated by an open middle pocket and a long straight cut. Keep more framed fronts on the northern grid and a smaller scale along the bottom.",
+    "terrace",
+    ["villa", 400, 0, 770, 0, 963, 318, 760, 391, 539, 152],
+    ["old", 0, 89, 431, 402, 262, 546, 0, 368],
+    ["brick", 544, 1000, 238, 779, 390, 658, 780, 1000],
+    ["plain", 737, 843, 897, 534, 1000, 503, 1000, 607, 834, 945]
+  ],
+  "3_-7": [
+    "The northern grid ends at a diagonal open strip. The curved lanes enclosing a green at lower left support a second house group.",
+    "plain",
+    ["terrace", 0, 0, 604, 0, 404, 309, 88, 290],
+    ["brick", 622, 0, 1000, 0, 766, 246, 576, 441, 449, 298],
+    ["villa", 48, 513, 310, 509, 413, 565, 487, 775, 377, 861, 124, 690],
+    ["terrace", 212, 1000, 302, 864, 445, 898, 493, 1000]
+  ],
+  "4_-7": [
+    "Long open margins and field-size divisions dominate. Pick out the small tight cluster on the eastern diagonal and the narrow southwest-facing strip below.",
+    "plain",
+    ["court", 616, 378, 994, 72, 1000, 426, 824, 529],
+    ["brick", 459, 1000, 674, 830, 727, 924, 657, 1000],
+    ["terrace", 770, 951, 951, 792, 1000, 857, 1000, 1000, 813, 1000]
+  ],
+  "5_-7": [
+    "Roofs cluster along a diagonal between large square yards and fields. The most continuous tiny roofs are just above the lower-right walled compounds.",
+    "plain",
+    ["court", 203, 406, 374, 282, 563, 405, 689, 257, 791, 399, 637, 536, 392, 534],
+    ["old", 379, 588, 597, 580, 764, 476, 941, 698, 819, 739, 743, 666, 544, 741],
+    ["brick", 462, 1000, 534, 755, 701, 695, 846, 752, 780, 1000]
+  ],
+  "6_-7": [
+    "Circular tanks, rectangular yards and field edges predominate. Short, narrow roof bands lead to a denser group along the lower left.",
+    "plain",
+    ["brick", 157, 854, 348, 606, 419, 652, 259, 873],
+    ["court", 0, 847, 139, 875, 246, 883, 390, 878, 293, 1000, 0, 1000]
+  ],
+  "7_-7": [
+    "A fragment of closely grouped house roofs clips the upper right corner. The strip of tanks and cleared parcels on the opposite side stays neutral.",
+    "plain",
+    ["court", 763, 0, 1000, 0, 1000, 206]
+  ],
+  "8_-7": [
+    "Two groups follow a diagonal arrangement with a gap of several fields. The wider grid at upper right is only partially occupied.",
+    "plain",
+    ["terrace", 492, 230, 790, 52, 1000, 228, 1000, 475, 885, 575, 694, 399],
+    ["court", 406, 669, 573, 366, 682, 451, 522, 726],
+    ["brick", 342, 1000, 464, 802, 705, 726, 503, 1000]
+  ],
+  "-6_-6": [
+    "Roofs appear almost entirely in an isolated rectangle at upper right beyond the marked city corner. Avoid extrapolating into the open fields.",
+    "plain",
+    ["court", 617, 254, 734, 0, 1000, 0, 1000, 395, 815, 318],
+    ["brick", 809, 1000, 866, 881, 980, 914, 902, 1000]
+  ],
+  "-2_-6": [
+    "A regular street network runs between fields and the canal. The occupied rows at top contrast with the visibly open plots south of the broad eastbound road.",
+    "plain",
+    ["terrace", 349, 0, 1000, 0, 895, 297, 283, 89],
+    ["villa", 275, 117, 904, 326, 820, 518, 221, 313],
+    ["classic", 201, 348, 807, 552, 786, 697, 170, 437]
+  ],
+  "-1_-6": [
+    "North of the canal, narrow packed lanes thin out toward large sheds. South of it small isolated streets sit beside much bigger compounds.",
+    "plain",
+    ["brick", 0, 0, 129, 0, 232, 250, 67, 316, 0, 208],
+    ["court", 226, 538, 606, 240, 617, 362, 383, 611],
+    ["terrace", 572, 562, 737, 377, 851, 562, 781, 651],
+    ["brick", 667, 1000, 842, 741, 976, 683, 821, 1000]
+  ],
+  "0_-6": [
+    "Close small roofs above the diagonal yard belt lead to open regular blocks on the east. Distinguish this edge from the isolated southwest ribbons.",
+    "plain",
+    ["old", 226, 0, 535, 0, 670, 168, 454, 393, 349, 146, 183, 193],
+    ["terrace", 573, 0, 1000, 0, 1000, 270, 879, 160, 680, 166],
+    ["brick", 86, 323, 320, 181, 425, 455, 279, 396, 54, 581],
+    ["terrace", 591, 893, 757, 848, 1000, 824, 1000, 1000, 771, 1000]
+  ],
+  "1_-6": [
+    "Much larger and more detached roof parcels surround the green and the crossing diagonals. The lower road borders more continuous small streets west of the main avenue.",
+    "villa",
+    ["classic", 496, 0, 854, 0, 980, 193, 816, 412, 648, 249],
+    ["terrace", 0, 0, 178, 0, 101, 259, 0, 179],
+    ["brick", 0, 839, 214, 829, 197, 1000, 0, 1000],
+    ["terrace", 242, 668, 529, 735, 473, 848, 239, 815],
+    ["plain", 0, 450, 192, 485, 203, 821, 0, 832]
+  ],
+  "2_-6": [
+    "Open parcels frame a central diagonal grid. The finer, detached knot near the road bend and the small east-edge rows read separately.",
+    "plain",
+    ["terrace", 279, 479, 461, 300, 764, 455, 541, 713],
+    ["old", 330, 0, 648, 0, 555, 168, 427, 115],
+    ["court", 58, 769, 160, 610, 280, 721, 225, 912],
+    ["brick", 888, 596, 1000, 397, 1000, 1000, 889, 1000]
+  ],
+  "3_-6": [
+    "Irregular strips converge on the northbound spine with uninterrupted small plots south of the eastbound road. The eastern fingers follow diagonal field divisions.",
+    "terrace",
+    ["plain", 0, 0, 534, 0, 381, 204, 186, 216, 0, 332],
+    ["old", 0, 422, 241, 244, 428, 316, 496, 523, 302, 706, 149, 577, 0, 680],
+    ["brick", 0, 810, 546, 809, 710, 1000, 0, 1000],
+    ["court", 521, 711, 632, 508, 849, 660, 773, 785, 675, 733]
+  ],
+  "4_-6": [
+    "Discrete house groups in the fields are joined by a dense southeast wedge. Straight lines alternate with less regular outer compounds.",
+    "plain",
+    ["court", 198, 356, 310, 290, 434, 362, 558, 225, 610, 284, 421, 501, 218, 563],
+    ["terrace", 368, 758, 559, 538, 848, 444, 1000, 537, 1000, 794, 663, 912, 547, 907],
+    ["old", 689, 431, 856, 222, 1000, 397, 1000, 528, 851, 438],
+    ["brick", 0, 788, 113, 600, 309, 749, 483, 1000, 388, 1000, 206, 868, 0, 971]
+  ],
+  "5_-6": [
+    "A broad diagonal corridor divides the sheet. Keep its yards conservative, with compact house runs in the west and larger, looser roof groups around the right-hand bend.",
+    "terrace",
+    ["plain", 599, 0, 900, 0, 695, 493, 509, 878, 939, 501, 1000, 529, 1000, 638, 530, 968, 321, 1000, 494, 639],
+    ["old", 0, 434, 317, 390, 468, 602, 273, 853, 0, 633],
+    ["court", 730, 447, 846, 208, 1000, 194, 1000, 427, 825, 575, 752, 568],
+    ["brick", 592, 1000, 798, 798, 1000, 712, 1000, 1000]
+  ],
+  "6_-6": [
+    "A diagonal road separates the main village roof mass from smaller lanes below. Farther east a few streets have clear setbacks between repeated units.",
+    "plain",
+    ["old", 0, 0, 335, 0, 538, 140, 333, 306, 113, 384, 0, 318],
+    ["court", 0, 597, 323, 456, 476, 599, 249, 833, 0, 875],
+    ["terrace", 497, 246, 822, 226, 829, 371, 495, 402],
+    ["brick", 0, 896, 295, 888, 566, 1000, 0, 1000]
+  ],
+  "7_-6": [
+    "Very broad repeated roofs occupy the western rectangles. Leave those unweighted and distinguish small groups along the lower oblique roads.",
+    "plain",
+    ["court", 344, 949, 437, 802, 504, 913, 454, 1000, 322, 1000],
+    ["brick", 717, 1000, 874, 784, 912, 637, 1000, 584, 1000, 870, 915, 1000]
+  ],
+  "8_-6": [
+    "Broken grids are set at an angle to the field strips. Plots become smaller and closer where streets meet at the southern junction.",
+    "plain",
+    ["terrace", 40, 175, 276, 0, 442, 0, 542, 141, 316, 244, 131, 245],
+    ["villa", 146, 270, 363, 253, 537, 170, 674, 289, 504, 536],
+    ["court", 0, 587, 159, 380, 430, 603, 266, 729],
+    ["brick", 36, 832, 412, 764, 613, 905, 598, 1000, 137, 1000]
+  ],
+  "9_-6": [
+    "A broad diagonal street pattern with circles grades into a finer angular mesh in the southeast. Keep the scattered plots at the upper edge quiet.",
+    "villa",
+    ["plain", 0, 0, 634, 0, 124, 456, 0, 439],
+    ["classic", 302, 687, 524, 439, 718, 622, 477, 846],
+    ["terrace", 484, 1000, 986, 531, 1000, 870, 655, 1000]
+  ],
+  "10_-6": [
+    "Two circles on the same avenue connect elongated partly occupied strips. A separate compact roof group lies at the far right.",
+    "plain",
+    ["villa", 96, 302, 345, 0, 498, 142, 394, 401, 231, 428],
+    ["classic", 189, 612, 371, 463, 513, 592, 305, 763],
+    ["court", 841, 344, 1000, 247, 1000, 556, 902, 478],
+    ["terrace", 0, 677, 132, 619, 251, 796, 75, 908, 0, 851]
+  ],
+  "-7_-5": [
+    "Large rectangular ponds, planted dikes and a channel leave no continuous visible house frontage.",
+    "plain"
+  ],
+  "-6_-5": [
+    "Two short settlement edges sit among fields along a nearly northward lane. Keep the remainder of the sparse field network quiet.",
+    "plain",
+    ["court", 691, 466, 757, 362, 943, 424, 903, 507, 807, 506, 763, 586],
+    ["brick", 621, 919, 681, 769, 722, 918, 674, 959]
+  ],
+  "-5_-5": [
+    "The dense settlement in the upper half ends sharply at planted strips. Distinguish its compressed centre and looser, irregular roadside edges.",
+    "plain",
+    ["old", 292, 117, 703, 245, 574, 521, 194, 397],
+    ["court", 197, 0, 785, 177, 765, 327, 715, 286, 719, 242, 282, 104, 181, 372, 127, 339, 186, 213, 254, 103],
+    ["brick", 117, 400, 621, 542, 775, 652, 359, 512, 132, 442]
+  ],
+  "-2_-5": [
+    "Only the eastern diagonal streets and a small lower pocket carry repeated roof groups. The central grid is almost entirely unoccupied.",
+    "plain",
+    ["villa", 604, 561, 850, 294, 1000, 295, 1000, 600, 815, 463, 697, 588],
+    ["terrace", 583, 642, 754, 580, 1000, 660, 1000, 957],
+    ["brick", 0, 1000, 47, 895, 368, 1000]
+  ],
+  "-1_-5": [
+    "Distinct diagonal grids lie on both sides of a broad avenue. Give wider fronts to the houses surrounding the central open plots and tighter treatment on the external ribbons.",
+    "terrace",
+    ["villa", 26, 440, 330, 375, 547, 614, 268, 808, 89, 672],
+    ["classic", 276, 815, 583, 631, 733, 782, 469, 892, 332, 898],
+    ["plain", 365, 311, 753, 136, 708, 481, 497, 543],
+    ["brick", 0, 697, 207, 842, 0, 967]
+  ],
+  "0_-5": [
+    "A leafy rectangular precinct and a broad avenue divide the house groups. Finer rows fill the lower angle and larger plots recur to the northeast.",
+    "terrace",
+    ["plain", 115, 385, 427, 0, 568, 0, 675, 428, 431, 633],
+    ["villa", 666, 221, 857, 0, 1000, 0, 1000, 459, 855, 406, 712, 541],
+    ["old", 0, 585, 171, 480, 392, 692, 223, 844],
+    ["brick", 338, 780, 558, 615, 648, 708, 513, 975]
+  ],
+  "1_-5": [
+    "The gridded western streets retain open plots, with sharply tighter parallel rows at bottom right. A broad wedge of fields remains at the top.",
+    "terrace",
+    ["plain", 210, 0, 941, 0, 803, 276, 584, 444, 397, 434],
+    ["villa", 0, 0, 181, 0, 365, 421, 229, 631, 0, 480],
+    ["classic", 323, 551, 514, 547, 655, 685, 556, 849, 377, 696],
+    ["brick", 633, 1000, 859, 737, 1000, 666, 1000, 1000]
+  ],
+  "2_-5": [
+    "A straight arterial crosses multiple diagonals. Roof bands are particularly tight above and below the looser grid in the central west.",
+    "terrace",
+    ["plain", 284, 236, 473, 0, 874, 0, 774, 346],
+    ["brick", 0, 17, 351, 0, 185, 241, 0, 418],
+    ["classic", 82, 468, 262, 294, 461, 555, 307, 698],
+    ["old", 0, 859, 142, 682, 295, 765, 488, 640, 587, 805, 495, 1000, 0, 1000],
+    ["brick", 685, 1000, 830, 807, 1000, 909, 1000, 1000]
+  ],
+  "3_-5": [
+    "Long shed banks end the diagonal neighbourhood abruptly. The most continuous strips of little roofs cluster on either side of the northbound road.",
+    "terrace",
+    ["old", 9, 482, 226, 307, 436, 466, 317, 583, 417, 690, 226, 861, 0, 809],
+    ["brick", 396, 0, 853, 0, 717, 152, 515, 277, 302, 185],
+    ["plain", 344, 801, 466, 688, 357, 578, 453, 472, 537, 526, 1000, 87, 1000, 1000, 556, 1000]
+  ],
+  "4_-5": [
+    "A narrow stepped residential band runs between fields and a very straight corridor. Avoid weighting the large ribbed roofs across the fields.",
+    "plain",
+    ["brick", 397, 0, 719, 0, 588, 175],
+    ["court", 540, 189, 623, 186, 804, 281, 983, 63, 1000, 319, 841, 461],
+    ["terrace", 575, 522, 705, 392, 827, 476, 978, 363, 881, 659, 681, 627],
+    ["old", 652, 775, 776, 661, 902, 685, 857, 912]
+  ],
+  "5_-5": [
+    "Dense, repeated roof strips end along a tilted transport corridor in the west. Differentiate the pocket across it and the sparse plots along the southern edge.",
+    "terrace",
+    ["court", 0, 0, 271, 0, 103, 344, 0, 397],
+    ["old", 158, 500, 375, 247, 655, 348, 510, 715, 423, 875, 246, 773],
+    ["brick", 555, 651, 666, 382, 1000, 193, 1000, 611, 704, 763],
+    ["plain", 296, 1000, 757, 782, 1000, 657, 1000, 1000]
+  ],
+  "6_-5": [
+    "The east-west strip and an angular green break the dense diagonal pattern. Keep large eastern compounds neutral where the streets meet the lower arterial.",
+    "terrace",
+    ["brick", 0, 0, 314, 0, 205, 189, 0, 206],
+    ["old", 0, 301, 143, 230, 411, 458, 275, 728, 0, 586],
+    ["brick", 358, 781, 597, 458, 761, 558, 538, 886],
+    ["plain", 751, 484, 828, 377, 1000, 488, 1000, 825, 665, 911, 863, 622]
+  ],
+  "7_-5": [
+    "An open middle band separates the narrow northern roof strips and southern housing. A finger of small homes extends down the central diagonal toward the road.",
+    "plain",
+    ["brick", 0, 90, 233, 0, 584, 0, 743, 252, 573, 322, 422, 181, 136, 341, 0, 478],
+    ["court", 291, 748, 365, 515, 581, 332, 671, 449, 538, 677],
+    ["terrace", 110, 821, 647, 688, 985, 656, 1000, 1000, 48, 1000],
+    ["villa", 808, 272, 981, 59, 1000, 548, 909, 625, 786, 522]
+  ],
+  "8_-5": [
+    "The broad angled road runs between large bare patches. Larger western plots give way to much tighter rows in the southeastern tip.",
+    "plain",
+    ["terrace", 0, 0, 390, 0, 244, 308, 309, 500, 0, 616],
+    ["villa", 0, 838, 319, 577, 579, 663, 394, 1000, 0, 1000],
+    ["court", 634, 623, 752, 519, 1000, 713, 842, 836],
+    ["old", 825, 928, 927, 800, 1000, 822, 1000, 1000, 809, 1000]
+  ],
+  "9_-5": [
+    "Houses on both sides of the main corridor sit in broad diagonal parcels. The grove gaps at the eastern edge and strip beside the lower corridor need a quieter treatment.",
+    "villa",
+    ["classic", 14, 266, 132, 128, 399, 356, 0, 445],
+    ["terrace", 0, 683, 300, 998, 0, 1000],
+    ["plain", 637, 0, 1000, 0, 1000, 1000, 583, 1000, 792, 611, 718, 346, 888, 269]
+  ],
+  "10_-5": [
+    "Large institutional roofs and cultivated strips surround two diagonal corridors. The closer-set street fronts are southwest and in a wedge entering from the right.",
+    "plain",
+    ["terrace", 0, 822, 194, 709, 574, 991, 0, 1000],
+    ["brick", 593, 1000, 1000, 526, 1000, 775, 808, 1000],
+    ["old", 840, 1000, 1000, 803, 1000, 1000]
+  ],
+  "11_-5": [
+    "The diagonals enclose a stepped settlement on the west and open field strips on the east. Rows become compressed near the southwest corner.",
+    "plain",
+    ["court", 51, 465, 288, 212, 532, 530, 370, 624, 251, 570],
+    ["old", 0, 500, 282, 620, 177, 864, 0, 1000],
+    ["brick", 193, 845, 258, 721, 548, 1000, 300, 1000]
+  ]
+}

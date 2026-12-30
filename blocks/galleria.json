@@ -1,0 +1,26 @@
+{
+  "places": [
+    {
+      "name": "Lyallpur Galleria",
+      "model": "galleria",
+      "x": 5033.47,
+      "z": -2129.28,
+      "height": 37,
+      "yaw": -2.06,
+      "tilt": 0.417,
+      "focusY": 14.5,
+      "distance": 152,
+      "clearance": 0,
+      "aliases": [
+        "Lyalpur Galleria Mall",
+        "Lyallpur Galleria Mall",
+        "Lyallpur Galleria I",
+        "Galleria 1",
+        "Galleria Canal Road",
+        "لائل پور گلیریا"
+      ]
+    }
+  ],
+  "masks": [[5122.06, -2094.43, 5080.1, -2046.24, 4986.73, -2126.62, 5034.2, -2172.0]],
+  "roads": []
+}

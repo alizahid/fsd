@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>City Atlas · Block review</title>
+  <link rel="icon" href="/mark.svg" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f7f4eb;
+      color: #183d37;
+      font:
+        15px/1.52 system-ui,
+        sans-serif;
+      max-width: 1420px;
+      margin: 0 auto;
+      padding: 3vh 4vw;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font-size: clamp(30px, 4vw, 54px);
+      letter-spacing: -0.052em;
+      line-height: 1.2;
+    }
+    h2 {
+      font-size: 25px;
+      letter-spacing: -0.03em;
+      line-height: 1.13;
+    }
+    header,
+    nav,
+    .row,
+    .actions,
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header {
+      border-top: 1px solid #bbc8b9;
+      padding: 14px 0 19px;
+    }
+    small {
+      font-size: 11px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-weight: 760;
+      color: #a34228;
+    }
+    a {
+      color: #136047;
+      text-underline-offset: 4px;
+      font-weight: 600;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.27fr) minmax(0, 1fr);
+      gap: 3vw;
+    }
+    #field {
+      margin: 0 auto;
+      width: min(80vh, 100%);
+    }
+    #traces {
+      display: block;
+      border-radius: 13px;
+      width: 100%;
+      background-color: #efe5cf;
+      cursor: crosshair;
+    }
+    #layers:not([hidden]) {
+      display: flex;
+      gap: 4px;
+      padding: 4px;
+      margin-bottom: 10px;
+      background: #e5e8dd;
+      border-radius: 11px;
+    }
+    #layers button {
+      flex: 1;
+      background: transparent;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    #layers button:hover {
+      background: #d4ddce;
+      color: #183d37;
+    }
+    #layers button[aria-pressed='true'] {
+      background: #175143;
+      color: white;
+    }
+    #traces a {
+      cursor: pointer;
+    }
+    #traces polygon[data-individual] {
+      stroke: #132d35;
+      stroke-width: 1.45;
+      vector-effect: non-scaling-stroke;
+    }
+    #individual:not([hidden]) {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0;
+      background: #e4ebdf;
+      border-radius: 11px;
+      padding: 9px;
+    }
+    #individual button,
+    #visitHouse {
+      font-size: 13px;
+      padding: 8px 11px;
+    }
+    #houseTitle {
+      margin-right: auto;
+    }
+    #doorNote {
+      font-size: 14px;
+      color: #395d53;
+    }
+    #traces a:hover polygon,
+    #traces a:focus-visible polygon {
+      fill: #fff4b5;
+      stroke: #10332d;
+      stroke-width: 2px;
+      vector-effect: non-scaling-stroke;
+    }
+    #mixInfo {
+      margin-top: 10px;
+      color: #49645c;
+      font-size: 13px;
+    }
+    #mixInfo strong {
+      color: #183d37;
+    }
+    #fullSheet {
+      padding: 6px 10px;
+    }
+    #legend {
+      display: flex;
+      gap: 6px 14px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+    #legend span::before {
+      content: '';
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--ink);
+      margin-right: 5px;
+      border-radius: 50%;
+    }
+    summary {
+      cursor: pointer;
+      color: #136047;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    #gis,
+    #aerialNote {
+      margin-top: 5px;
+    }
+    #map {
+      position: relative;
+      aspect-ratio: 1;
+      isolation: isolate;
+      overflow: hidden;
+      border-radius: 13px;
+      background: #ede6d5;
+      max-height: 80vh;
+      width: min(80vh, 100%);
+      margin: auto;
+    }
+    #map img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      opacity: 0.94;
+      z-index: -1;
+    }
+    #map button {
+      border: 1px solid #16483c57;
+      position: absolute;
+      background: #faf4d50d;
+      padding: 0;
+      border-radius: 0;
+      display: grid;
+      place-items: center;
+    }
+    #map button.site:before {
+      content: '';
+      background: #135743;
+      width: 32%;
+      aspect-ratio: 1;
+      border-radius: 100%;
+      box-shadow: 0 0 0 1.5px white;
+    }
+    #map button:hover,
+    #map button[aria-pressed='true'],
+    #map button:focus-visible {
+      background: #ed6d38aa;
+      outline: 2px solid #903115;
+      z-index: 1;
+    }
+    #map button:disabled {
+      background: #fffaf1b0;
+      border-color: transparent;
+      cursor: default;
+    }
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    input,
+    select,
+    button,
+    .primary {
+      font: inherit;
+      color: inherit;
+      border: 1px solid #bac7ba;
+      border-radius: 8px;
+      background: white;
+      padding: 9px 12px;
+      cursor: pointer;
+      min-width: 0;
+    }
+    input {
+      cursor: text;
+      flex: 1;
+      min-width: 130px;
+    }
+    select {
+      max-width: 100%;
+    }
+    aside,
+    nav,
+    #matches {
+      min-width: 0;
+    }
+    #matches {
+      width: 0;
+      flex: 1;
+      font-weight: 600;
+    }
+    nav {
+      flex-wrap: nowrap;
+    }
+    button:hover,
+    .primary:hover {
+      background: #a3462a;
+      color: white;
+    }
+    .primary {
+      background: #175143;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      border: none;
+    }
+    section {
+      border-top: 1px solid #bac7ba;
+      padding-top: 14px;
+      display: grid;
+      gap: 10px;
+    }
+    #stats,
+    #intro,
+    footer {
+      font-size: 13px;
+      color: #49645c;
+    }
+    #links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px 16px;
+      font-size: 14px;
+    }
+    #detail {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    #sub {
+      flex: 0 0 142px;
+      aspect-ratio: 1;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    #sub button {
+      background: #ffffff12;
+      border-radius: 0;
+      border: 1px solid #23463570;
+      padding: 0;
+    }
+    #sub button:hover,
+    #sub button:focus-visible,
+    #sub button[aria-pressed='true'] {
+      background: #ce481aaa;
+    }
+    .actions {
+      justify-content: start;
+      gap: 14px;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 18px;
+      padding: 12px 0;
+      border-top: 1px solid #bac7ba;
+    }
+    @media (max-width: 830px) {
+      #houseTitle {
+        flex-basis: 100%;
+      }
+      #individual button,
+      #visitHouse {
+        flex: 1 0 auto;
+        min-height: 40px;
+        text-align: center;
+      }
+      main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      #map,
+      #field {
+        width: min(100%, 54vh);
+      }
+      aside {
+        gap: 10px;
+      }
+      header {
+        padding: 9px 0;
+      }
+      body {
+        padding: 2vh 4vw;
+      }
+      #detail {
+        gap: 12px;
+      }
+      #sub {
+        flex-basis: 125px;
+      }
+    }
+  </style>
+  <header>
+    <div>
+      <small id="total">City Atlas</small>
+      <h1 id="name">Block review</h1>
+    </div>
+    <a id="back" href="/">Explore in 3D ↗</a>
+  </header>
+  <main>
+    <div id="map" aria-label="North-up city map"><img alt="" /></div>
+    <div id="field" hidden>
+      <div id="layers" role="group" aria-label="Sheet layer" hidden>
+        <button id="aerialLayer" aria-controls="traces" aria-pressed="true">Aerial marks</button>
+        <button id="houseMix" aria-controls="traces" aria-pressed="false">House mix</button>
+        <button id="latest" aria-controls="traces" aria-pressed="false" hidden>Latest pass</button>
+      </div>
+      <svg
+        id="traces"
+        viewBox="0 0 1000 1000"
+        role="img"
+        aria-label="Aerial observations and fitted house outlines on a one kilometre map"
+      ></svg>
+      <div id="mixInfo" hidden>
+        <div class="row">
+          <strong id="mixCount" aria-live="polite"></strong>
+          <button id="fullSheet" hidden>Full sheet</button>
+        </div>
+        <div id="individual" hidden>
+          <strong id="houseTitle" aria-live="polite"></strong>
+          <button id="previousHouse" aria-label="Previous individual design">← Back</button>
+          <button id="nextHouse" aria-label="Next individual design">Find first →</button>
+          <a id="visitHouse" class="primary" hidden>View in 3D ↗</a>
+        </div>
+        <p id="mixHelp"></p>
+        <p id="doorNote" hidden></p>
+      </div>
+      <div id="legend"></div>
+    </div>
+    <aside>
+      <div class="row">
+        <input
+          id="search"
+          type="search"
+          aria-label="Find a district or site"
+          placeholder="Find an area or landmark"
+        /><select id="region" aria-label="Filter by region">
+          <option value="">All sectors</option>
+        </select>
+      </div>
+      <nav>
+        <button id="prev" aria-label="Previous sheet">←</button
+        ><select id="matches" aria-label="Choose sheet"></select
+        ><button id="next" aria-label="Next sheet">→</button>
+      </nav>
+      <section id="summary" aria-live="polite">
+        <div class="row">
+          <small id="tag"></small><button id="inspect" aria-pressed="false">Inspect sheet</button>
+        </div>
+        <h2 id="title"></h2>
+        <p id="note"></p>
+        <p id="stats"></p>
+        <details id="context">
+          <summary>Map observations</summary>
+          <p id="aerialNote" hidden></p>
+          <p id="gis"></p>
+        </details>
+        <div id="links"></div>
+      </section>
+      <section>
+        <div id="detail">
+          <div id="sub"></div>
+          <div>
+            <strong id="extent">Full 1 km sheet</strong>
+            <p id="intro">
+              Choose a 200 m square for a closer look. Select it again for the full sheet. North is up.
+            </p>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="primary" id="scene">Open 3D ↗</a><a id="plan">Top view</a
+          ><a target="_blank" rel="noopener" id="sat">Google satellite ↗</a
+          ><a target="_blank" rel="noopener" id="source">Esri mosaic ↗</a>
+        </div>
+      </section>
+      <section>
+        <small>Reading the map</small>
+        <p id="reading">
+          Dots mark custom sites. Inspect a sheet to see the aerial observations before clipping to roads
+          and buildings. Select an orange house to see it in 3D. The pale edge marks the front.
+          Individual façades, property lines and imagery dates are uncertain.
+        </p>
+        <p id="houseReading" hidden>
+          Dark outlines mark individually designed homes. Gate sides are illustrative and read from the
+          street. House mix shows neighbourhood patterns. Latest pass isolates the new designs. Street
+          layouts, roof outlines and neighbourhood photographs guide the models. Individual façades,
+          entrances and floor counts are estimates. On a keyboard, tab to the map and use the arrow keys
+          to move between roofs. Press Enter for 3D.
+        </p>
+      </section>
+    </aside>
+  </main>
+  <footer>
+    © OpenStreetMap contributors · Overture Maps · Microsoft · Google Open Buildings · Modified
+    Copernicus Sentinel data (2026)
+  </footer>
+  <script type="module" src="/review.js"></script>
+</html>

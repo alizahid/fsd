@@ -1,0 +1,1155 @@
+{
+  "name": "Faisalabad",
+  "region": "Punjab, Pakistan",
+  "native": "فیصل آباد",
+  "origin": [
+    73.0790905,
+    31.4187077
+  ],
+  "radiusKm": 12,
+  "lowRiseHomes": true,
+  "blocks": [
+    "canal",
+    "abdullah",
+    "kohinoor",
+    "galleria",
+    "west",
+    "north",
+    "south",
+    "station",
+    "central",
+    "paradise",
+    "liaqat",
+    "residentia",
+    "parks",
+    "campuses",
+    "civic",
+    "madina-core",
+    "madina-west",
+    "madina-north",
+    "civil-lines",
+    "west-rows",
+    "north-rows",
+    "east-rows",
+    "samanabad",
+    "fringe",
+    "north-detail",
+    "west-detail",
+    "east-detail",
+    "centre-detail",
+    "north-streets",
+    "west-streets",
+    "east-streets",
+    "centre-infill",
+    "east-infill",
+    "north-infill",
+    "west-infill",
+    "north-edges",
+    "east-edges",
+    "west-edges"
+  ],
+  "boundaryWay": 1060020695,
+  "marketRadius": 550,
+  "overture": "2026-12-16.0",
+  "sentinel": "S2C_43RCQ_20261215_0_L2A",
+  "heightManifests": [
+    "39_EPSG_32643_2023_06_30.json"
+  ],
+  "landmarks": [
+    {
+      "name": "Clock Tower",
+      "model": "tower",
+      "x": 0,
+      "z": 0,
+      "distance": 102,
+      "yaw": -0.643,
+      "height": 33,
+      "clearance": 33,
+      "tilt": 0.404,
+      "focusY": 13.8
+    },
+    {
+      "name": "Qaisery Gate",
+      "model": "gate",
+      "x": 466.7,
+      "z": -28.8,
+      "distance": 44,
+      "yaw": 1.89,
+      "height": 14,
+      "clearance": 10,
+      "tilt": 0.25,
+      "focusY": 5.8
+    },
+    {
+      "name": "Gumti Fountain",
+      "model": "fountain",
+      "x": 504.4,
+      "z": -33.4,
+      "distance": 40,
+      "yaw": 1.736,
+      "height": 11,
+      "clearance": 10,
+      "tilt": 0.445,
+      "focusY": 5
+    }
+  ],
+  "streets": [
+    [
+      "Chiniot Bazaar",
+      -9,
+      -143
+    ],
+    [
+      "Katchery Bazaar",
+      98,
+      -105
+    ],
+    [
+      "Rail Bazaar",
+      139,
+      -9
+    ],
+    [
+      "Karkhana Bazaar",
+      109,
+      93
+    ],
+    [
+      "Montgomery Bazaar",
+      10,
+      143
+    ],
+    [
+      "Jhang Bazaar",
+      -98,
+      110
+    ],
+    [
+      "Bhawana Bazaar",
+      -142,
+      9
+    ],
+    [
+      "Aminpur Bazaar",
+      -106,
+      -96
+    ]
+  ],
+  "neighborhoods": {
+    "Madina Town": [
+      3732.6,
+      461,
+      -1.301,
+      0.57,
+      52,
+      3.4
+    ],
+    "Peoples Colony No. 1": [
+      2612.9,
+      965.9,
+      -0.193,
+      0.37,
+      34,
+      3.4
+    ],
+    "Gulberg": [
+      -1896.3,
+      -826.3,
+      -1.309,
+      0.37,
+      34,
+      3.4
+    ],
+    "Samanabad": [
+      -934.5,
+      3424.8,
+      -1.84,
+      0.57,
+      52,
+      3.4
+    ],
+    "Ghulam Muhammad Abad": [
+      -3067,
+      -3221.1,
+      -2.9,
+      0.515,
+      37,
+      3.9
+    ],
+    "Gulistan Colony": [
+      2065.9,
+      -2327.5,
+      -0.179,
+      0.254,
+      22,
+      3.4
+    ],
+    "Satellite Town": [
+      -1006.4,
+      4198.2,
+      -1.28,
+      0.43,
+      41,
+      4.2
+    ],
+    "Eden Valley": [
+      7337.1,
+      -1863.1,
+      1.087,
+      0.36,
+      22,
+      3.4
+    ],
+    "Raja Colony": [
+      -1949.21,
+      -1040.79,
+      -0.28,
+      0.43,
+      44,
+      3.7
+    ],
+    "Gulberg lanes": [
+      -1562.63,
+      301.03,
+      0.5,
+      0.46,
+      44,
+      3.6
+    ],
+    "Fareed Colony": [
+      -2240.65,
+      -1229.91,
+      -0.34,
+      0.6,
+      128,
+      3
+    ],
+    "Muneerabad": [
+      -3978.69,
+      -1057.51,
+      -2.7397,
+      0.46,
+      54,
+      4.1
+    ],
+    "Sheikh Colony": [
+      -4103.56,
+      1197.31,
+      -1.9818,
+      0.59,
+      90,
+      3.7
+    ],
+    "Nisar Colony": [
+      -2114.23,
+      4156.31,
+      -1.9788,
+      0.51,
+      67,
+      3.7
+    ],
+    "Ali Housing Colony": [
+      -5616.56,
+      1052.19,
+      -2.7248,
+      0.38,
+      39,
+      4.1
+    ],
+    "Raheem Gardens": [
+      -2177.69,
+      5103.2,
+      -0.433,
+      0.51,
+      54,
+      3.7
+    ],
+    "Kaleem Shaheed Colony": [
+      -5185.69,
+      -1963.97,
+      2.7116,
+      0.51,
+      62,
+      3.7
+    ],
+    "Gokhowal": [
+      2014.28,
+      -6238.26,
+      -0.42,
+      0.59,
+      72,
+      3.7
+    ],
+    "Bajwa Chak": [
+      358.5,
+      -7076.03,
+      2.7116,
+      0.51,
+      51,
+      3.7
+    ],
+    "North of Ghaziabad": [
+      2958.95,
+      -5341.02,
+      -2.7108,
+      0.46,
+      54,
+      4.1
+    ],
+    "Panjwar": [
+      -1084.38,
+      -7026.66,
+      -0.05,
+      0.51,
+      46,
+      3.7
+    ],
+    "West Malik Pur": [
+      5126.58,
+      -3807.54,
+      0.4108,
+      0.46,
+      54,
+      4.1
+    ],
+    "East Malik Pur": [
+      5688.12,
+      -4008.5,
+      0.4108,
+      0.38,
+      39,
+      4.1
+    ],
+    "Jaranwala Road lanes": [
+      6519.21,
+      1621.04,
+      -2.7508,
+      0.46,
+      54,
+      4.1
+    ],
+    "Southern cross streets": [
+      3730.23,
+      4503.24,
+      1.9816,
+      0.38,
+      39,
+      4.1
+    ],
+    "Waris Pura": [
+      1455.99,
+      3703.69,
+      -2.0112,
+      0.51,
+      50,
+      3.7
+    ],
+    "D Type Colony": [
+      -69.15,
+      3883.95,
+      1.169,
+      0.51,
+      63,
+      3.7
+    ],
+    "Jinnah Colony lanes": [
+      -675.52,
+      -348.02,
+      -2.739,
+      0.46,
+      54,
+      4.1
+    ],
+    "Elahi Abad": [
+      2840.98,
+      3747.58,
+      -1.9836,
+      0.59,
+      73,
+      3.7
+    ],
+    "Sarfraz Colony": [
+      1024.89,
+      3366.33,
+      -1.9916,
+      0.51,
+      48,
+      3.7
+    ],
+    "Ahmadabad": [
+      3327.26,
+      -3071.84,
+      1.1598,
+      0.51,
+      57,
+      3.7
+    ],
+    "Tariq Abad": [
+      2404.51,
+      -1013.95,
+      -0.4024,
+      0.51,
+      54,
+      3.7
+    ],
+    "Kahkashan Colony": [
+      5328.9,
+      687,
+      -0.2881,
+      0.29,
+      30,
+      3.6
+    ],
+    "Shahbaz Town": [
+      -4875.9,
+      67.8,
+      2.7777,
+      0.34,
+      32,
+      3.6
+    ],
+    "Partab Nagar": [
+      -2192.5,
+      938.5,
+      0.4299,
+      0.349,
+      33,
+      3.6
+    ],
+    "Khalidabad": [
+      -1358.7,
+      1181.4,
+      0.4224,
+      0.345,
+      34,
+      3.6
+    ],
+    "Noor Pur": [
+      2034.5,
+      -3940.9,
+      2.8011,
+      0.32,
+      32,
+      3.6
+    ],
+    "Northeast farm lanes": [
+      4467.6,
+      -7259.2,
+      2.8142,
+      0.47,
+      49,
+      3.6
+    ],
+    "North canal lanes": [
+      -704.5,
+      -5964.2,
+      1.5103,
+      0.32,
+      37,
+      3.6
+    ],
+    "Southern village courts": [
+      2900.8,
+      9163.3,
+      -2.6435,
+      0.48,
+      47,
+      3.6
+    ],
+    "Nisar Colony bend": [
+      -1231,
+      3913,
+      -1.884,
+      0.181,
+      16,
+      3.55
+    ],
+    "Mahfooz Park lanes": [
+      1974,
+      3032,
+      1.756,
+      0.245,
+      19,
+      4
+    ],
+    "Waris Pura terraces": [
+      994,
+      4199,
+      -3.207,
+      0.245,
+      19,
+      4
+    ],
+    "D Type side street": [
+      238,
+      4002,
+      -1.207,
+      0.245,
+      22,
+      4
+    ],
+    "Raza Abad": [
+      -3241,
+      -1345,
+      1.311,
+      0.215,
+      17,
+      4
+    ],
+    "Ghulam Muhammad Abad lanes": [
+      -3421,
+      -3021,
+      -1.202,
+      0.245,
+      17,
+      4
+    ],
+    "Nowaban Wala": [
+      -2046,
+      4198,
+      -2.554,
+      0.269,
+      16,
+      3.62
+    ],
+    "Madina Town courts": [
+      4162,
+      406,
+      1.957,
+      0.245,
+      17,
+      4
+    ],
+    "Saeed Colony terraces": [
+      4660,
+      -609,
+      -3.423,
+      0.215,
+      17,
+      4
+    ],
+    "Rachna Town": [
+      4311,
+      3810,
+      0.343,
+      0.245,
+      17,
+      4
+    ],
+    "Kohinoor side street": [
+      4194,
+      950,
+      -1.846,
+      0.245,
+      17,
+      4
+    ],
+    "Muslim Town": [
+      1277,
+      -4560,
+      -1.176,
+      0.245,
+      17,
+      4
+    ],
+    "Yousaf Abad": [
+      6325,
+      -5207,
+      -3.39,
+      0.215,
+      17,
+      4
+    ],
+    "Ghaziabad": [
+      2818,
+      -5163,
+      3.53,
+      0.245,
+      17,
+      4
+    ],
+    "Zeenat Town": [
+      -726,
+      -7998,
+      -1.456,
+      0.251,
+      17,
+      3.75
+    ],
+    "Muneerabad side street": [
+      -3818,
+      -1431,
+      -0.21,
+      0.245,
+      17,
+      4
+    ],
+    "Yaseen Abad low terraces": [
+      1950,
+      4345,
+      -0.116,
+      0.26,
+      17,
+      2.39
+    ],
+    "Shahbaz Town courtyard lane": [
+      -4796,
+      166,
+      -1.35,
+      0.26,
+      17,
+      2.39
+    ],
+    "Malik Pur low terraces": [
+      5095,
+      -4129,
+      -3.253,
+      0.26,
+      17,
+      2.39
+    ],
+    "Panjwar low houses": [
+      -650,
+      -6850,
+      2.112,
+      0.26,
+      17,
+      2.39
+    ],
+    "Gulistan curved rails": [
+      2427,
+      -1849,
+      -0.083,
+      0.235,
+      18,
+      3.65
+    ],
+    "Samanabad courts": [
+      -583,
+      3298,
+      -3.35,
+      0.21,
+      17,
+      3.35
+    ],
+    "Yaseen Abad parapets": [
+      1953,
+      4309,
+      -3.33,
+      0.235,
+      17,
+      2.45
+    ],
+    "Yousaf Abad gardens": [
+      6304,
+      -5249,
+      0.041,
+      0.163,
+      16,
+      3.37
+    ],
+    "Northern cross street": [
+      2035,
+      -4657,
+      -1.24,
+      0.18,
+      15,
+      3.32
+    ],
+    "Ghaziabad lane": [
+      2785,
+      -4679,
+      -3.09,
+      0.208,
+      17,
+      2.63
+    ],
+    "Khayban Colony villa": [
+      4841,
+      -1865,
+      -1.378,
+      0.235,
+      25,
+      3.65
+    ],
+    "Amin Town balconies": [
+      3952,
+      -2894,
+      -1.342,
+      0.235,
+      18,
+      3.65
+    ],
+    "Saeed Colony gardens": [
+      4566,
+      -777,
+      -1.44,
+      0.158,
+      16,
+      3.52
+    ],
+    "Ghulam Muhammad Abad galleries": [
+      -2889,
+      -2900,
+      -1.265,
+      0.165,
+      16,
+      3.46
+    ],
+    "Muneerabad verandas": [
+      -3788,
+      -995,
+      3.486,
+      0.214,
+      18,
+      3.24
+    ],
+    "Nowaban Wala terraces": [
+      -2022,
+      4256,
+      -1.262,
+      0.235,
+      17,
+      2.45
+    ],
+    "Elahi Abad painted gates": [
+      2794,
+      3793,
+      -1.18,
+      0.161,
+      16,
+      2.96
+    ],
+    "Gatti side street": [
+      5700,
+      -5795,
+      1.598,
+      0.184,
+      17,
+      2.36
+    ],
+    "Eastern paired terraces": [
+      3779,
+      -1972,
+      -3.322,
+      0.182,
+      16,
+      3.46
+    ],
+    "Western lane gates": [
+      -2814,
+      849,
+      0.31,
+      0.192,
+      16,
+      3.51
+    ]
+  },
+  "collections": {
+    "Old City & civic landmarks": "tower gate fountain museum council lyall gts baber",
+    "Madina Town & surroundings": "madinay hockey mujahid madinapark fgs parkRowWest pessi boulevard saeed quba",
+    "Neighborhoods": "gulbergRows khayaban khayabanPark edenmosque edencircle edenpark samanabad samHospital tanki dakkan metro",
+    "Civil Lines": "dps golf",
+    "Parks & sports": "garden jet stadium sindbad kaleem dhobi dground",
+    "Universities": "uaf gcuf ntu fmu gcwuf",
+    "Towers & shopping": "galleria kohinoor sitara bc gateway paradise meezan",
+    "Abdullah Gardens & Canal Road": "abdullah ayesha amina mcdonalds kfc kashmir abdullahpur jhal gatwala",
+    "Rail, air & industry": "station nishatabad airport crescent gtps pepsi",
+    "Northern neighbourhoods": "gulshanMadina hassanPark wakeelPark universityTown muslimTown sandal",
+    "Western neighbourhoods": "gmHospital golMasjid gct modelBazaar rehmatRows",
+    "Eastern neighbourhoods": "garvaish edenbilal najaf",
+    "Central and southern streets": "lasalle innerRing dogar iqbalTank ghosia canalLake"
+  },
+  "details": {
+    "Ghanta Ghar · Clock face": [
+      0,
+      0,
+      0.22,
+      0.09,
+      29,
+      19
+    ],
+    "Eight bazaars · Aerial": [
+      0,
+      0,
+      0.06,
+      1.46,
+      436,
+      0
+    ]
+  },
+  "placeOrder": [
+    "tower",
+    "madinay",
+    "hockey",
+    "mujahid",
+    "gate",
+    "fountain",
+    "garden",
+    "gcuf",
+    "stadium",
+    "jet",
+    "galleria",
+    "abdullah",
+    "madinapark",
+    "fgs",
+    "parkRowWest",
+    "pessi",
+    "boulevard",
+    "saeed",
+    "quba",
+    "dground",
+    "uaf",
+    "lyall",
+    "sitara",
+    "museum",
+    "ntu",
+    "fmu",
+    "gcwuf",
+    "sindbad",
+    "kaleem",
+    "dhobi",
+    "bc",
+    "baber",
+    "council",
+    "station",
+    "kohinoor",
+    "kashmir",
+    "jhal",
+    "airport",
+    "nishatabad",
+    "crescent",
+    "gateway",
+    "gatwala",
+    "gtps",
+    "abdullahpur",
+    "ayesha",
+    "amina",
+    "mcdonalds",
+    "kfc",
+    "pepsi",
+    "paradise",
+    "meezan",
+    "gts",
+    "dps",
+    "golf",
+    "gulbergRows",
+    "khayaban",
+    "khayabanPark",
+    "edenmosque",
+    "edencircle",
+    "edenpark",
+    "samanabad",
+    "samHospital",
+    "tanki",
+    "dakkan",
+    "metro",
+    "gulshanMadina",
+    "hassanPark",
+    "wakeelPark",
+    "universityTown",
+    "muslimTown",
+    "sandal",
+    "gmHospital",
+    "golMasjid",
+    "gct",
+    "modelBazaar",
+    "rehmatRows",
+    "garvaish",
+    "edenbilal",
+    "najaf",
+    "lasalle",
+    "innerRing",
+    "dogar",
+    "iqbalTank",
+    "ghosia",
+    "canalLake"
+  ],
+  "doorBaseline": "door-baseline.json",
+  "doorRegions": [
+    "centre",
+    "east",
+    "north",
+    "west"
+  ],
+  "houseRegions": [
+    "centre",
+    "west",
+    "east",
+    "north"
+  ],
+  "surveyRegions": [
+    "centre",
+    "west",
+    "east",
+    "north"
+  ],
+  "tours": {
+    "Madina Town": [
+      {
+        "model": "madinay"
+      },
+      {
+        "id": "west-homes",
+        "title": "West terraces",
+        "model": "madinay",
+        "x": 4159.5,
+        "z": 212.65,
+        "yaw": 0.55,
+        "distance": 30,
+        "tilt": 0.22,
+        "focusY": 3.8
+      },
+      {
+        "id": "east-homes",
+        "title": "East street",
+        "model": "madinay",
+        "x": 4233.8,
+        "z": 279.3,
+        "yaw": -1.83,
+        "distance": 36,
+        "tilt": 0.33,
+        "focusY": 3.5
+      },
+      {
+        "id": "mosque",
+        "title": "Medina Masjid",
+        "model": "madinay",
+        "x": 4199.8,
+        "z": 338.2,
+        "yaw": -0.56,
+        "distance": 58,
+        "tilt": 0.39,
+        "focusY": 5.1
+      },
+      {
+        "model": "hockey"
+      },
+      {
+        "model": "mujahid"
+      },
+      {
+        "model": "madinapark"
+      },
+      {
+        "model": "fgs"
+      },
+      {
+        "model": "parkRowWest"
+      },
+      {
+        "id": "corner",
+        "title": "Park terraces",
+        "model": "parkRowWest",
+        "x": 3674.6,
+        "z": 331.4,
+        "yaw": -1.15,
+        "distance": 48,
+        "tilt": 0.25,
+        "focusY": 3.9
+      },
+      {
+        "model": "pessi"
+      },
+      {
+        "model": "boulevard"
+      },
+      {
+        "model": "saeed"
+      },
+      {
+        "model": "quba"
+      }
+    ]
+  },
+  "districtLabels": [
+    [
+      "Old City",
+      0,
+      0
+    ],
+    [
+      "Madina Town",
+      3912,
+      283
+    ],
+    [
+      "Abdullah Gardens",
+      8570,
+      -3540
+    ],
+    [
+      "Samanabad",
+      -1092,
+      3480
+    ],
+    [
+      "Ghulam Muhammad Abad",
+      -3011,
+      -2962
+    ],
+    [
+      "Khayaban Gardens",
+      994,
+      -6313
+    ],
+    [
+      "Gulberg",
+      -1692,
+      -607
+    ],
+    [
+      "Peoples Colony",
+      2771,
+      1128
+    ],
+    [
+      "Civil Lines",
+      410,
+      -1890
+    ],
+    [
+      "Eden Valley",
+      7845,
+      -1832
+    ],
+    [
+      "Saeed Colony",
+      4652,
+      -1420
+    ],
+    [
+      "D Type Colony",
+      6,
+      4211
+    ],
+    [
+      "Rachna Town",
+      3955,
+      3642
+    ],
+    [
+      "Shadab Colony",
+      -6189,
+      1953
+    ],
+    [
+      "University Town",
+      31,
+      -8600
+    ],
+    [
+      "Gulistan Colony",
+      2032,
+      -2143
+    ],
+    [
+      "Kohinoor",
+      4200,
+      1050
+    ],
+    [
+      "Shahbaz Town",
+      -4820,
+      364
+    ],
+    [
+      "Chibban",
+      2392,
+      -1698
+    ],
+    [
+      "Malik Pur",
+      5138,
+      -3664
+    ],
+    [
+      "Sitara Colony",
+      -2549,
+      4346
+    ],
+    [
+      "Nisar Colony",
+      -1067,
+      4185
+    ],
+    [
+      "Tariq Abad",
+      2292,
+      -906
+    ],
+    [
+      "Waris Pura",
+      831,
+      4446
+    ],
+    [
+      "Jameelabad",
+      2755,
+      -4202
+    ],
+    [
+      "Muslim Town",
+      828,
+      -4811
+    ],
+    [
+      "Humayun Town",
+      6929,
+      1460
+    ],
+    [
+      "Sabina Town",
+      7551,
+      -5221
+    ],
+    [
+      "Jilani Pura",
+      1134,
+      1390
+    ],
+    [
+      "Kahkashan Colony",
+      4926,
+      738
+    ],
+    [
+      "Raja Colony",
+      -2025,
+      -949
+    ],
+    [
+      "Fareed Colony",
+      -2256,
+      -1082
+    ]
+  ],
+  "ambiguousPlacePins": [
+    [
+      400,
+      223
+    ],
+    [
+      1065,
+      1620
+    ],
+    [
+      1069,
+      1617
+    ],
+    [
+      1070,
+      1617
+    ],
+    [
+      1692,
+      -864
+    ]
+  ],
+  "aerialRegions": [
+    "centre",
+    "west",
+    "east",
+    "north"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "places": [
+    {
+      "model": "samanabad",
+      "name": "Samanabad Sports Complex",
+      "x": -1260.0,
+      "z": 3694.0,
+      "yaw": 0.39,
+      "distance": 188,
+      "tilt": 0.71,
+      "height": 15,
+      "focusY": 3.5,
+      "clearance": 0,
+      "aliases": ["Sports Complex Samanabad", "Samanabad Faisalabad", "سمن آباد"]
+    },
+    {
+      "model": "samHospital",
+      "name": "Government General Hospital Samanabad",
+      "x": -1148.03,
+      "z": 3708.44,
+      "yaw": -2.44,
+      "distance": 163,
+      "tilt": 0.398,
+      "height": 18,
+      "focusY": 7,
+      "clearance": 0,
+      "aliases": ["GGH Samanabad", "Samanabad Hospital", "گورنمنٹ جنرل ہسپتال سمن آباد"]
+    },
+    {
+      "model": "tanki",
+      "name": "Tanki Wala Ground",
+      "x": -809.66,
+      "z": 3641.15,
+      "yaw": -0.51,
+      "distance": 105,
+      "tilt": 0.5,
+      "height": 19,
+      "focusY": 7,
+      "clearance": 0,
+      "aliases": ["Samanabad Water Tower", "Tanki Park", "OHR Samanabad 1"]
+    },
+    {
+      "model": "dakkan",
+      "name": "Dakkan Park",
+      "x": -903.39,
+      "z": 3883.49,
+      "yaw": -0.55,
+      "distance": 349,
+      "tilt": 0.92,
+      "height": 8,
+      "focusY": 2,
+      "clearance": 0,
+      "aliases": ["Dhakan Park", "Dhakkan Park"]
+    }
+  ],
+  "masks": [
+    [-1140.81, 3632.98, -1261.65, 3767.74, -1331.63, 3704.98, -1210.8, 3570.23],
+    [-1232.41, 3576.36, -1338.56, 3694.74, -1398.87, 3640.66, -1292.72, 3522.28],
+    [-1070.7, 3685.11, -1143.47, 3766.26, -1200.05, 3715.52, -1127.28, 3634.37],
+    [-798.8, 3645.52, -817.49, 3666.36, -833.13, 3652.34, -814.43, 3631.5],
+    [
+      -943.58, 3498.64, -867.11, 3411.81, -749.72, 3514.6, -726.15, 3579.72, -726.15, 3603.2,
+      -727.48, 3624.91, -730.59, 3644.85, -734.59, 3662.58, -753.27, 3667.44
+    ],
+    [-1032.59, 3851.27, -949.18, 3762.37, -844.0, 3850.55, -785.25, 3890.3, -812.09, 4042.07]
+  ],
+  "treeMasks": [],
+  "roads": []
+}

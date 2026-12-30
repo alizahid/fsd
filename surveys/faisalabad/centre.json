@@ -1,0 +1,254 @@
+{
+ "-1_-4": [
+  "works",
+  "Sindhu Pura has tightly packed lanes west of a broken diagonal strip of large roofs. The southeast edge remains open."
+ ],
+ "0_-4": [
+  "garden",
+  "Muslim Town shows narrow parallel rows between green courts, with larger institutional footprints in the south."
+ ],
+ "1_-4": [
+  "campus",
+  "Officer Block has broad compounds and large roofs in the southwest with a diagonal commercial strip to the northeast."
+ ],
+ "2_-4": [
+  "works",
+  "Noor Pur includes conspicuous long sheds either side of the north–south artery, embedded in fine-grain housing."
+ ],
+ "3_-4": [
+  "mixed",
+  "Jameelabad has diagonal shopping streets converging at the southern edge, surrounded by dense blocks."
+ ],
+ "-1_-3": [
+  "lanes",
+  "Greenview Colony's west-facing grid is dense. The eastern side has several green interior compounds."
+ ],
+ "0_-3": [
+  "campus",
+  "Large college buildings to the north and marked open land to the south, separated by a curved road."
+ ],
+ "1_-3": [
+  "garden",
+  "Gulistan Colony A Block has large rectangular greens either side of the northbound road and closer rows at the south."
+ ],
+ "2_-3": [
+  "mixed",
+  "Gulistan Colony No. 2 has a broad junction, several branching lanes and larger institutional plots to the south."
+ ],
+ "3_-3": [
+  "lanes",
+  "Ahmadabad has a tight diagonal street grid and ribbons of shops. The unusual long roofs occur along the edges."
+ ],
+ "-1_-2": [
+  "campus",
+  "The agricultural university's large rectangular buildings form a diagonal spine. The cross streets extend into open land."
+ ],
+ "0_-2": [
+  "campus",
+  "Long, mostly open university blocks transition to the curved stadium edge on the east."
+ ],
+ "1_-2": [
+  "mixed",
+  "Taj Colony has a fan of streets between the stadium grounds and a wedge of larger building footprints."
+ ],
+ "2_-2": [
+  "lanes",
+  "Gulistan Colony No. 1 shows individual roof courts across the long strips previously classified as warehouses. Keep the wider arterial clear."
+ ],
+ "3_-2": [
+  "lanes",
+  "Nighaban Pura includes long joined housing rows beyond the western edge of the divided road."
+ ],
+ "-1_-1": [
+  "campus",
+  "The campus grid and cricket grounds open into the dense blocks along the southeast boundary."
+ ],
+ "0_-1": [
+  "garden",
+  "Civil Lines has unusually generous green compounds with freestanding buildings, separated by broad roads."
+ ],
+ "1_-1": [
+  "campus",
+  "Jinnah Garden paths and the adjacent large green plot take up most of the west. Dense shopping streets meet at the east."
+ ],
+ "2_-1": [
+  "mixed",
+  "Tariq Abad has converging commercial roads and close housing rows beyond an open rectilinear plot in the centre."
+ ],
+ "3_-1": [
+  "mixed",
+  "Abdullah Pur is cut diagonally by the canal and a second transport corridor, with large central compounds."
+ ],
+ "-1_0": [
+  "garden",
+  "Sant Pura's curved streets arc around small parks beside the college and the larger eastern ground."
+ ],
+ "0_0": [
+  "mixed",
+  "The ring and eight radiating bazaars have nearly continuous street commerce, with compact blocks behind."
+ ],
+ "1_0": [
+  "mixed",
+  "Station approach with civic buildings north of the fan of roads, shopfronts to the southwest and the first rail tracks."
+ ],
+ "2_0": [
+  "works",
+  "The railway yard divides two flanks of open compounds. The canal skirts the south edge."
+ ],
+ "3_0": [
+  "mixed",
+  "A broad canal crossing and major junction connect the college buildings and tightly spaced commercial rows."
+ ],
+ "-1_1": [
+  "lanes",
+  "Close housing rows continue through several apparent workshop polygons west of the rail approach. Small open courts break up the grid."
+ ],
+ "0_1": [
+  "mixed",
+  "A rail crossing and heterogeneous broad compounds interrupt otherwise fine domestic roof patterns in Factory Area."
+ ],
+ "1_1": [
+  "works",
+  "Jilani Pura has long footprint groups parallel to the rail lines, large institutional strips and the canal crossing."
+ ],
+ "2_1": [
+  "garden",
+  "A curving planned street pattern encloses a series of park islands near the sports complex."
+ ],
+ "3_1": [
+  "garden",
+  "Peoples Colony No. 1 has large setbacks, a semicircular green, short commercial frontages and a broad planted grid."
+ ],
+ "-1_2": [
+  "campus",
+  "Most of the block is a large rectangular green crossed by straight paths, with a college along its southeast edge."
+ ],
+ "0_2": [
+  "works",
+  "Dar-e-Ahsan has linear sheds west of a long green belt, with the canal taking the southeast diagonal."
+ ],
+ "1_2": [
+  "mixed",
+  "The canal corner, mixed-size civic plots and a shopping spine frame the planned blocks south of the main crossing."
+ ],
+ "2_2": [
+  "garden",
+  "Peoples Colony No. 2 has small nested parks in the north and the long wedge of Kashmir Park to the south."
+ ],
+ "3_2": [
+  "mixed",
+  "Muhammad Abad has a large arterial crossing between the school grounds and tighter linear workshop blocks."
+ ],
+ "-1_3": [
+  "campus",
+  "Samanabad's college, playing grounds and central garden sit north of the triangular retail junction."
+ ],
+ "0_3": [
+  "mixed",
+  "Zulfiqar Colony has shop rows along a diagonal meeting the east–west route and small courts by the canal."
+ ],
+ "1_3": [
+  "lanes",
+  "Sarfraz Colony's crowded staggered rows open out at a large southeast park and scattered long workshop roofs."
+ ],
+ "2_3": [
+  "garden",
+  "Haseeb Shaheed Colony shows a grid of small parks in parallel blocks and a larger green strip to the east."
+ ],
+ "3_3": [
+  "lanes",
+  "Rabbani Colony's tightly spaced streets change direction at a diagonal spine with shops on its east side."
+ ],
+ "-1_4": [
+  "mixed",
+  "Satellite Town's regular housing surrounds playing fields and a commercial strip on the canal bank."
+ ],
+ "0_4": [
+  "lanes",
+  "D Type Colony has tighter housing on the east side of the canal interrupted by parks and broad civic plots."
+ ],
+ "1_4": [
+  "lanes",
+  "Waris Pura has two diagonal retail streets through close-packed terraces. The roof mosaic is finer than the mapped building outlines."
+ ],
+ "2_4": [
+  "lanes",
+  "The tight house courses continue across the major commercial routes at Yaseen Abad. Apparent shed outlines often span two rows."
+ ],
+ "3_4": [
+  "lanes",
+  "Elahi Abad is tightly built north of the diagonal commercial road. The southern edge transitions to sparse streets."
+ ],
+ "-1_5": [
+  "mixed",
+  "Gosia Park's area is partly outside the boundary. Fine lanes and open compounds west of the waterway meet a busy bank road."
+ ],
+ "0_5": [
+  "works",
+  "Rana Park has broad industrial parcels on the west and denser houses around a sequence of small parks to the east."
+ ],
+ "1_5": [
+  "lanes",
+  "Karim Town has continuous dense rows around Shalimar Park, with sparser outer edges to the southeast."
+ ],
+ "2_5": [
+  "village",
+  "Dense blocks alongside the northwest diagonal taper into long partially occupied plots and open fields."
+ ],
+ "3_5": [
+  "fields",
+  "Most of the grid is open. A single arterial with some built frontage passes sparse side streets."
+ ],
+ "0_6": [
+  "village",
+  "Only the northeast strip is inside the boundary, with tight roadside settlement and larger isolated blocks."
+ ],
+ "1_6": [
+  "lanes",
+  "Compact parallel streets occupy the northwest half, giving way to separated houses and open plots."
+ ],
+ "2_6": [
+  "fields",
+  "A fringe of partially occupied streets runs along the north with broad open vegetation to the southeast."
+ ],
+ "3_6": [
+  "village",
+  "A dense triangular cluster beside a narrow waterway contrasts with wide fields on the west."
+ ],
+ "0_7": [
+  "fields",
+  "The city boundary clips a very small eastern corner. The surrounding scene is mostly open with a few regular side roads."
+ ],
+ "1_7": [
+  "fields",
+  "Scattered groups along farm access roads leave most of this boundary block open."
+ ],
+ "2_7": [
+  "fields",
+  "A short occupied grid in the northwest gives way to crossing tracks and continuous field cover."
+ ],
+ "3_7": [
+  "village",
+  "Rows of houses and commercial fronts concentrate on a diagonal road beside a watercourse, with a separate eastern pocket."
+ ],
+ "1_8": [
+  "fields",
+  "The boundary follows the diagonal canal. Small isolated plots sit in broad bands of vegetation."
+ ],
+ "2_8": [
+  "fields",
+  "A crossing pair of rural roads links isolated structures, with a watercourse near the southwest corner."
+ ],
+ "3_8": [
+  "fields",
+  "Very few structures beside a narrow north–south watercourse, with open land on both banks."
+ ],
+ "2_9": [
+  "fields",
+  "Only a small wedge beside the diagonal watercourse lies inside the city. The adjacent grid has little roof cover."
+ ],
+ "3_9": [
+  "village",
+  "A compact southern settlement at a rural junction straddles the boundary, with very sparse northern plots."
+ ]
+}

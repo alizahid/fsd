@@ -1,0 +1,82 @@
+{
+  "places": [
+    {
+      "model": "kashmir",
+      "name": "Kashmir Underpass",
+      "aliases": [
+        "Kashmir Pul",
+        "Kashmir Pull",
+        "Kashmir Bridge",
+        "East Canal Road",
+        "West Canal Road",
+        "Canal Expressway"
+      ],
+      "x": 5291,
+      "z": -2471,
+      "yaw": -0.69,
+      "distance": 112,
+      "tilt": 0.39,
+      "height": 4,
+      "clearance": 0,
+      "focusY": 0
+    },
+    {
+      "model": "abdullahpur",
+      "name": "Abdullahpur",
+      "aliases": [
+        "Abdullahpur Underpass",
+        "Abdullah Pur Flyover",
+        "Lyallpur Underpass",
+        "Jaranwala Road"
+      ],
+      "x": 2500,
+      "z": -49,
+      "yaw": -0.97,
+      "distance": 220,
+      "tilt": 0.49,
+      "height": 4,
+      "clearance": 0,
+      "focusY": 0
+    },
+    {
+      "model": "jhal",
+      "name": "Jhal Khanuana",
+      "aliases": [
+        "Jhal Chowk",
+        "Jhal Khanuwala Flyover",
+        "Sufi Barkat Ali Underpass",
+        "Samundri Road",
+        "Satiana Road"
+      ],
+      "x": 1396,
+      "z": 915,
+      "yaw": 1.14,
+      "distance": 315,
+      "tilt": 0.52,
+      "height": 13,
+      "clearance": 0,
+      "focusY": 0
+    },
+    {
+      "model": "gatwala",
+      "name": "Gatwala Bridge",
+      "aliases": ["Gattwala Underpass", "Gatwala Underpass", "Sheikhupura Road"],
+      "x": 10724,
+      "z": -5318,
+      "yaw": -0.58,
+      "distance": 288,
+      "tilt": 0.51,
+      "height": 4,
+      "clearance": 0,
+      "focusY": 0
+    }
+  ],
+  "masks": [],
+  "roads": [],
+  "crossings": [
+    { "x": 5290, "z": -2471, "half": 21, "ramp": 117 },
+    { "x": 2500, "z": -49, "half": 25, "ramp": 120 },
+    { "x": 1396, "z": 915, "half": 49, "ramp": 117 },
+    { "x": 10724, "z": -5318, "half": 61, "ramp": 124 }
+  ]
+}

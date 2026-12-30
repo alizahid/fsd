@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fffdf7" />
+    <title>Faisalabad · City Atlas</title>
+    <link rel="icon" href="/mark.svg" />
+  </head>
+  <body>
+    <main>
+      <canvas
+        id="map"
+        aria-label="Interactive 3D city. Drag to move, right-drag to orbit, scroll to zoom."
+        tabindex="0"
+      ></canvas>
+      <div id="labels"></div>
+      <header>
+        <div class="anchor">
+          <button class="panel" id="city" aria-label="Choose city" aria-expanded="false">
+            <img src="/mark.svg" alt="" width="42" height="42" /><span
+              ><strong></strong><small></small></span
+            ><i data-icon="chevron-down"></i>
+          </button>
+          <div id="cities" class="menu panel" hidden></div>
+        </div>
+        <div class="tools">
+          <div class="anchor">
+            <button class="panel" id="search" aria-label="Search the city">
+              <i data-icon="search"></i><span>Search the city</span><kbd>⌘ K</kbd>
+            </button>
+            <div class="menu panel" id="finder" hidden>
+              <div class="field">
+                <i data-icon="search"></i
+                ><input
+                  aria-label="Search"
+                  autocomplete="off"
+                  placeholder="Search places, roads and shops"
+                /><button aria-label="Close search" data-close><i data-icon="x"></i></button>
+              </div>
+              <div id="results"></div>
+            </div>
+          </div>
+          <div class="anchor">
+            <button class="panel square" id="light" aria-label="Lighting" title="Lighting">
+              <i data-icon="sun"></i>
+            </button>
+            <div class="menu panel" id="lighting" hidden><h3>Time of day</h3></div>
+          </div>
+          <div class="anchor">
+            <button class="panel square" id="layers" aria-label="Map layers" title="Map layers">
+              <i data-icon="layers"></i>
+            </button>
+            <div class="menu panel" id="options" hidden>
+              <h3>Map layers</h3>
+              <label>Landmarks<input type="checkbox" checked id="pins" /></label>
+              <label>Street names<input type="checkbox" checked id="names" /></label>
+              <label>Local places<input type="checkbox" id="local" /></label>
+              <label>Shadows<input type="checkbox" checked id="shadows" /></label>
+              <h3>Review this view</h3>
+              <button id="copy-view">Copy camera link</button>
+              <a id="satellite" target="_blank" rel="noopener noreferrer">Google satellite ↗</a>
+              <a id="panorama" target="_blank" rel="noopener noreferrer">Street View ↗</a>
+            </div>
+          </div>
+        </div>
+      </header>
+      <section class="panel" id="tour" aria-label="Abdullah Gardens tour" hidden>
+        <div>
+          <small>Abdullah Gardens</small>
+          <select aria-label="Neighborhood view"></select>
+        </div>
+        <button data-prev aria-label="Previous view"><i data-icon="chevron-left"></i></button>
+        <button data-next aria-label="Next view"><i data-icon="chevron-right"></i></button>
+        <button data-dismiss aria-label="Hide neighborhood tour"><i data-icon="x"></i></button>
+      </section>
+      <nav aria-label="Map controls">
+        <button id="north" class="panel" title="Point north" aria-label="Point north">
+          <svg viewBox="-24 -24 48 48" width="46" height="46">
+            <text y="-12" text-anchor="middle" fill="currentColor" font-size="9" font-weight="800">
+              N
+            </text>
+            <path d="M0 -9L6 4L0 2L-6 4Z" fill="#d75636" />
+            <path d="M0 16L-6 4L0 6L6 4Z" fill="#405452" />
+          </svg>
+        </button>
+        <div class="panel stack">
+          <button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+          <button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+        </div>
+        <button class="panel square" id="dimension" title="Switch map perspective">2D</button>
+        <button class="panel square" id="home" title="Reset view" aria-label="Reset view">
+          <i data-icon="scan"></i>
+        </button>
+        <button
+          class="panel square"
+          id="orbit"
+          aria-pressed="false"
+          title="Orbit this view"
+          aria-label="Orbit this view"
+        >
+          <i data-icon="play"></i><i data-icon="pause"></i>
+        </button>
+      </nav>
+      <div id="dock" class="panel">
+        <button id="back" aria-label="Previous landmarks"><i data-icon="chevron-down"></i></button>
+        <aside id="places" aria-label="Landmark shortcuts"></aside>
+        <button id="forward" aria-label="More landmarks"><i data-icon="chevron-down"></i></button>
+      </div>
+      <footer>
+        <div>
+          <span id="scale"></span
+          ><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener"
+            >© OpenStreetMap</a
+          >
+          ·
+          <a href="https://overturemaps.org/" target="_blank" rel="noopener">Overture</a>
+        </div>
+        <div class="anchor">
+          <button class="panel" id="info" aria-label="Map information and help">
+            <i data-icon="info"></i>
+          </button>
+          <div class="menu panel" id="about" hidden></div>
+        </div>
+      </footer>
+      <div id="error" role="alert"></div>
+      <div id="loader"><img src="/mark.svg" width="56" alt="" />Building the city…</div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

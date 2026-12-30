@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Faisalabad · Residential coverage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f8f6ee;
+      color: #173d34;
+      font:
+        16px/1.5 system-ui,
+        sans-serif;
+      margin: 0 auto;
+      padding: 2.4vw 4vw;
+      max-width: 1440px;
+    }
+    a {
+      font-weight: 650;
+      color: #135f4c;
+      text-underline-offset: 3px;
+    }
+    header,
+    nav,
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    header {
+      justify-content: space-between;
+      border-block: 1px solid #c4ccbf;
+      padding: 14px 0;
+      font-size: 14px;
+    }
+    small {
+      color: #a54727;
+      letter-spacing: 0.12em;
+      font-weight: 750;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(310px, 1fr);
+      gap: 5vw;
+      margin-top: 24px;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      background: #edeee5;
+      cursor: crosshair;
+      border-radius: 12px;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font-size: clamp(40px, 5vw, 78px);
+      line-height: 1.04;
+      letter-spacing: -0.065em;
+      margin: 6px 0 18px;
+    }
+    h2 {
+      line-height: 1.2;
+      font-size: 23px;
+      margin: 7px 0 10px;
+      letter-spacing: -0.035em;
+    }
+    p {
+      color: #496259;
+      margin-bottom: 16px;
+    }
+    #summary {
+      font-size: 18px;
+    }
+    nav {
+      padding: 4px;
+      gap: 3px;
+      background: #e1e6da;
+      border-radius: 9px;
+      margin: 20px 0 10px;
+    }
+    button {
+      font:
+        650 14px/1.45 system-ui,
+        sans-serif;
+      color: inherit;
+      border: none;
+      background: none;
+      cursor: pointer;
+      border-radius: 6px;
+      flex: 1;
+      padding: 9px 2px;
+    }
+    button[aria-pressed='true'],
+    .visit {
+      color: #fff;
+      border-radius: 7px;
+      background: #195242;
+    }
+    .legend {
+      gap: 6px;
+      font-size: 12px;
+    }
+    .legend span {
+      width: 19px;
+      height: 15px;
+      border-radius: 2px;
+    }
+    article {
+      margin: 22px 0;
+      padding: 18px 0;
+      border-block: 1px solid #c4ccbf;
+    }
+    .visit {
+      display: inline-block;
+      padding: 9px 15px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    #hint,
+    footer {
+      font-size: 14px;
+    }
+    footer {
+      padding: 16px 0;
+    }
+    @media (max-width: 760px) {
+      body {
+        padding: 14px;
+      }
+      main {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      section {
+        display: contents;
+      }
+      canvas {
+        order: 2;
+      }
+      article {
+        order: 3;
+        margin: 4px 0;
+      }
+      #hint {
+        order: 4;
+      }
+      h1 {
+        margin: 0;
+        font-size: 44px;
+      }
+      #summary {
+        font-size: 16px;
+        margin: 0;
+      }
+      nav {
+        margin: 4px 0;
+      }
+      header {
+        font-size: 13px;
+      }
+      main {
+        margin-top: 18px;
+      }
+    }
+  </style>
+  <header>
+    <small>City Atlas / Residential coverage</small
+    ><a href="gallery.html#street-60">New street views ↗</a>
+  </header>
+  <main>
+    <canvas
+      width="1540"
+      height="1540"
+      tabindex="0"
+      aria-label="Faisalabad, north up. Select a 200 metre square with a tap or the arrow keys. Press Enter for the block review."
+    ></canvas>
+    <section>
+      <h1>Faisalabad</h1>
+      <p id="summary">Loading house studies…</p>
+      <nav aria-label="Map layer">
+        <button data-key="added" aria-pressed="true">Latest pass</button>
+        <button data-key="individual" aria-pressed="false">All individual</button>
+        <button data-key="remaining" aria-pressed="false">Remaining</button>
+      </nav>
+      <div class="legend"></div>
+      <article aria-live="polite">
+        <small id="area">Selected square</small>
+        <h2 id="title"></h2>
+        <p id="info"></p>
+        <a class="visit" hidden>Review this square ↗</a>
+      </article>
+      <p id="hint">
+        Select a 200 m square to see its counts. Each square represents mapped building parts, which can
+        include sections of a larger roof. Gate positions and finishes are estimates. North is up.
+      </p>
+    </section>
+  </main>
+  <footer>
+    <a href="house-coverage.csv">Download the counts</a> · <a href="/blocks.html">All city sheets</a> ·
+    <a href="/">Explore in 3D</a>
+  </footer>
+  <script type="module">
+    const find = (s) => document.querySelector(s)
+    const canvas = find('canvas')
+    const ctx = canvas.getContext('2d')
+    const base = '/cities/faisalabad/'
+    const get = async (url) => {
+      const r = await fetch(url)
+      if (!r.ok) throw Error(url)
+      return r
+    }
+    const fmt = (n) => n.toLocaleString('en')
+    async function run() {
+      const [csv, { boundary }, { sheets }] = await Promise.all([
+        get('house-coverage.csv').then((r) => r.text()),
+        get(base + 'index.json').then((r) => r.json()),
+        get(base + 'sheets.json').then((r) => r.json()),
+      ])
+      const points = new Map()
+      // 110 cells cover 22 km, with a small margin around the city outline.
+      const step = 14,
+        left = -9700,
+        top = -12300
+      const totals = { eligible: 0, individual: 0, added: 0, remaining: 0 }
+      for (const line of csv.trim().split('\n').slice(1)) {
+        const [region, key, n, eligible, added, individual, remaining] = line.trim().split(',')
+        const [u, v] = key.split('_').map(Number)
+        const x = (1000 * u - 500 - left) / 200 + (n % 5),
+          y = (1000 * v - 500 - top) / 200 + Math.floor(n / 5)
+        const p = {
+          x,
+          y,
+          key,
+          n,
+          region,
+          eligible: +eligible,
+          added: +added,
+          individual: +individual,
+          remaining: +remaining,
+        }
+        for (const k of Object.keys(totals)) totals[k] += p[k]
+        points.set(x + ',' + y, p)
+      }
+      const labels = {
+        added: 'newly assigned designs',
+        individual: 'individual designs',
+        remaining: 'generated designs remaining',
+      }
+      const path = new Path2D()
+      for (let i = 0; i < boundary.length; i += 2)
+        path.lineTo(((boundary[i] - left) * step) / 200, ((boundary[i + 1] - top) * step) / 200)
+      path.closePath()
+      const marker = location.hash.slice(1)
+      let active =
+        Array.from(points.values()).find((p) => p.key + '/' + p.n === (marker || '4_-2/11')) ||
+        points.values().next().value
+      let mode = 'added'
+      const map = document.createElement('canvas')
+      map.width = map.height = canvas.width
+      const g = map.getContext('2d')
+      function draw() {
+        const remaining = mode === 'remaining'
+        const colors = remaining
+          ? ['#d6dbcd', '#f1c99d', '#e59360', '#c05d39', '#852f26']
+          : ['#d6dbcd', '#a9d1b0', '#62ae93', '#278375', '#124c46']
+        const limits = remaining ? [0, 1, 26, 76, 151] : [0, 1, 11, 31, 76]
+        const legend = find('.legend')
+        legend.replaceChildren()
+        colors.forEach((color, i) => {
+          const key = document.createElement('span')
+          key.style.background = color
+          legend.append(
+            key,
+            document.createTextNode(
+              i === 0 ? '0' : i === 4 ? limits[i] + '+' : limits[i] + '–' + (limits[i + 1] - 1),
+            ),
+          )
+        })
+        find('#summary').textContent =
+          fmt(totals[mode]) +
+          ' ' +
+          labels[mode] +
+          ' across ' +
+          fmt([...points.values()].filter((p) => p[mode] > 0).length) +
+          ' squares. The city outline contains ' +
+          fmt(totals.eligible) +
+          ' eligible parts.'
+        g.fillStyle = '#edeee5'
+        g.fillRect(0, 0, map.width, map.height)
+        g.fillStyle = '#faf9f3'
+        g.fill(path)
+        for (const p of points.values()) {
+          g.fillStyle = colors[limits.findLastIndex((n) => p[mode] >= n)]
+          g.fillRect(p.x * step, p.y * step, step - 1, step - 1)
+        }
+        g.strokeStyle = '#6e7b6a'
+        g.lineWidth = 2
+        g.stroke(path)
+        g.fillStyle = '#25463f'
+        g.fillRect(56, 1450, 5 * step, 5)
+        g.font = 'bold 25px system-ui'
+        g.fillText('1 km', 56, 1493)
+        g.fillText('N ↑', 1450, 90)
+        select(active)
+      }
+      function select(p) {
+        active = p
+        ctx.drawImage(map, 0, 0)
+        ctx.beginPath()
+        ctx.arc((p.x + 0.5) * step, (p.y + 0.5) * step, 25, 0, Math.PI * 2)
+        for (const [color, w] of [
+          ['#fff', 11],
+          ['#172b2b', 6],
+        ]) {
+          ctx.strokeStyle = color
+          ctx.lineWidth = w
+          ctx.stroke()
+        }
+        find('#area').textContent = p.region + ' / Sheet ' + p.key + ' / Cell ' + p.n
+        const label = sheets[p.key].labels[0]
+        find('#title').textContent = label
+          ? 'Near ' + label
+          : 'Row ' + (1 + Math.floor(p.n / 5)) + ', column ' + (1 + (p.n % 5))
+        find('#info').textContent =
+          p.added +
+          ' new in this pass. ' +
+          p.individual +
+          ' of ' +
+          p.eligible +
+          ' parts have individual designs. ' +
+          p.remaining +
+          ' still use generated designs.'
+        const view = find('.visit')
+        view.hidden = false
+        view.href =
+          '/blocks.html?inspect=' +
+          (mode === 'added' && p.added ? 'latest' : 'houses') +
+          '#' +
+          p.key +
+          '/' +
+          p.n
+      }
+      function choose(p) {
+        if (!p) return
+        select(p)
+        history.replaceState(null, '', '#' + p.key + '/' + p.n)
+      }
+      canvas.onclick = (e) => {
+        const r = canvas.getBoundingClientRect()
+        const x = ((e.clientX - r.left) * 110) / r.width,
+          y = ((e.clientY - r.top) * 110) / r.height
+        let closest,
+          dist = 2
+        for (const p of points.values()) {
+          const d = Math.hypot(p.x + 0.5 - x, p.y + 0.5 - y)
+          if (d < dist) {
+            closest = p
+            dist = d
+          }
+        }
+        choose(closest)
+      }
+      canvas.onkeydown = (e) => {
+        if (e.key === 'Enter') return find('.visit').click()
+        const delta = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] }[
+          e.key
+        ]
+        if (!delta) return
+        e.preventDefault()
+        const [dx, dy] = delta
+        let best = Infinity,
+          nearest
+        for (const p of points.values()) {
+          const u = p.x - active.x,
+            v = p.y - active.y
+          if (u * dx + v * dy <= 0) continue
+          const score = u * u + v * v + 5 * (u * dy - v * dx) ** 2
+          if (score < best) {
+            best = score
+            nearest = p
+          }
+        }
+        choose(nearest)
+      }
+      for (const button of document.querySelectorAll('button')) {
+        button.onclick = () => {
+          mode = button.dataset.key
+          for (const b of document.querySelectorAll('button'))
+            b.setAttribute('aria-pressed', String(b === button))
+          draw()
+        }
+      }
+      draw()
+    }
+    run().catch((e) => {
+      find('#summary').textContent =
+        'Open this page through the local City Atlas server to load coverage.'
+      console.error(e)
+    })
+  </script>
+</html>

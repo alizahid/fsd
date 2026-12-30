@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ayesha Block mosque and park imagery search",
+        "purpose": "Search extent only. Not a parcel boundary or a satellite footprint.",
+        "catalog": "https://imagehunter.apollomapping.com/v2/home",
+        "date": "2026-11-20",
+        "preferred_scene": "ACQ_PNEO4_07825008506775",
+        "other_candidates": ["ACQ_PNEO4_07825008506773", "ACQ_PNEO4_07825008506776"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[73.1645,31.445],[73.172,31.445],[73.172,31.452],[73.1645,31.452],[73.1645,31.445]]]
+      }
+    }
+  ]
+}

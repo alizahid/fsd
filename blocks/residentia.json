@@ -1,0 +1,35 @@
+{
+  "places": [],
+  "excludePlaces": [["Gatwala Residentia",10922,-5189],["Gatwala Commercial Hub",10913,-5259]],
+  "deferredPlaces": [
+    {
+      "name": "Gatwala Commercial Hub",
+      "model": "residentia",
+      "x": 10923,
+      "z": -5186,
+      "height": 68,
+      "yaw": -2.53,
+      "tilt": 0.4,
+      "focusY": 25,
+      "distance": 283,
+      "clearance": 0,
+      "aliases": [
+        "Gatwala Residentia",
+        "GCH",
+        "GCHF",
+        "Gatwala Chowk",
+        "Selfie Art World",
+        "Pixel Park",
+        "Royal Mall",
+        "گٹ والا کمرشل ہب"
+      ]
+    }
+  ],
+  "masks": [
+    [
+      11003.32, -5214.08, 10997.4, -5207.31, 11026.01, -5182.3, 10960.21, -5107.0, 10949.67, -5116.22,
+      10924.66, -5087.6, 10786.96, -5206.61, 10855.13, -5257.26, 10907.22, -5294.08, 10916.73, -5289.76
+    ]
+  ],
+  "roads": []
+}
