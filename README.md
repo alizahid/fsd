@@ -22,10 +22,21 @@ Open the URL printed by Vite. The gallery’s Explore links assume [port 5173](h
 
 ## Deploy
 
+### Render on Git push
+
+The [Render Blueprint](render.yaml) deploys `faisalabad-atlas` as a static site from `main`. It uses Node 24, runs `npm ci --include=dev && npm run build` and publishes only `dist/`. The build uses the prepared map data in Git. No Python environment, secrets or running server are needed.
+
+1. Push `main` to a GitHub, GitLab or Bitbucket repository accessible to Render.
+2. In the [Render dashboard](https://dashboard.render.com/), select **New → Blueprint**, connect the repository and select `main`. Keep the default `render.yaml` path and automatic sync enabled.
+3. Review the single static site and click **Deploy Blueprint**. Once live, check the home page and `/blocks.html` on the assigned domain.
+
+Subsequent pushes to `main` trigger a build automatically. The [Blueprint](https://render.com/docs/blueprint-spec) sets a one-year browser cache for content-hashed files under `/assets/` and revalidates city manifests under `/cities/`. Keep these settings aligned with [the headers for other hosts](public/_headers).
+
+### Local preview and ZIP upload
+
 Run `npm ci` and `npm run package` at the project root. This builds the site into `dist/`, checks every map tile against its source and verifies the contents of `city-atlas.zip`. Use `npm run preview` to test the result locally. The Python pipeline is only needed to regenerate source data.
 
 - For [Cloudflare Pages Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/), open Workers & Pages → Create application → Get started → Drag and drop your files. Name the project, upload `city-atlas.zip` and deploy. For updates, upload a fresh ZIP to the same project.
-- For automatic Git deployments, choose Git integration when creating the project. Set the build command to `npm run build` and output directory to `dist`. A Direct Upload project cannot switch to Git integration later.
 - On another static host, serve the contents of `dist/` at the domain root over HTTPS. Enable gzip or Brotli for HTML, CSS, JS and JSON. Serve the binary tile files as ordinary static files. The viewer decompresses them itself. Keep the license files and use the [cache rules](public/_headers) for hashed assets and city manifests. Hosts without support for `_headers` need equivalent rules in their own configuration.
 
 The viewer fetches nearby tiles on demand. The production build scales down the background textures and keeps the full building data. With Playwright and Chrome available, run `node scripts/check-bandwidth.mjs` after building to measure cold loads in the local production preview. It checks a 1 MB response body budget for the initial view and a sample street. Other locations and camera angles load different amounts.
